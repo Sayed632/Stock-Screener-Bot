@@ -69380,5 +69380,13 @@
     "score": 3.0,
     "priority": "Low",
     "logged_at": "2026-11-30 14:17:33"
+  },
+  {
+    "date": "2026-12-01",
+    "name": "COFORGE",
+    "entry_price": 2071.0,
+    "screens": [
+      "Swing"
+    ]
   }
 ]
