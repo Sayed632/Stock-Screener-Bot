@@ -84848,5 +84848,21 @@
     "score": 2.0,
     "priority": "Low",
     "logged_at": "2026-12-09 17:15:17"
+  },
+  {
+    "date": "2026-12-10",
+    "name": "BAJAJFINSV",
+    "entry_price": 1834.3,
+    "screens": [
+      "Swing"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "name": "HEROMOTOCO",
+    "entry_price": 5575.0,
+    "screens": [
+      "Swing"
+    ]
   }
 ]
