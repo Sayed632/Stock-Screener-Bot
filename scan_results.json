@@ -1,6 +1,6 @@
 {
-  "scan_time": "2026-12-11 20:01:21",
-  "total_stocks": 175,
+  "scan_time": "2026-12-14 19:57:13",
+  "total_stocks": 181,
   "screen_counts": {
     "High Piotroski": 25,
     "Magic Formula": 25,
@@ -8,15 +8,15 @@
     "Jim Slater Zulu": 25,
     "Driehaus Momentum": 25,
     "Altman Z Score": 25,
-    "Crash Recovery": 13,
-    "Quality 40-80": 25,
+    "Crash Recovery": 21,
+    "Quality 40-80": 24,
     "Swing Pick": 25,
     "High FII + Promoter": 25
   },
   "stocks": [
     {
       "name": "Glaxosmi. Pharma",
-      "price": "2885",
+      "price": "2872",
       "screens": "High Piotroski, Driehaus Momentum, Swing Pick",
       "screen_count": 3,
       "score": 5.5,
@@ -24,8 +24,26 @@
       "url": "https://www.screener.in/company/GLAXO/consolidated/"
     },
     {
+      "name": "HDFC AMC",
+      "price": "2758",
+      "screens": "Driehaus Momentum, Swing Pick, High FII + Promoter",
+      "screen_count": 3,
+      "score": 5.5,
+      "priority": "Medium",
+      "url": "https://www.screener.in/company/HDFCAMC/"
+    },
+    {
+      "name": "TCS",
+      "price": "2614",
+      "screens": "Magic Formula, High FII + Promoter",
+      "screen_count": 2,
+      "score": 5.0,
+      "priority": "Medium",
+      "url": "https://www.screener.in/company/TCS/consolidated/"
+    },
+    {
       "name": "Castrol India",
-      "price": "193",
+      "price": "192",
       "screens": "Magic Formula, High FII + Promoter",
       "screen_count": 2,
       "score": 5.0,
@@ -33,17 +51,17 @@
       "url": "https://www.screener.in/company/CASTROLIND/"
     },
     {
-      "name": "Indosolar",
-      "price": "197",
-      "screens": "High Piotroski, Magic Formula, Altman Z Score",
+      "name": "SPARC",
+      "price": "174",
+      "screens": "Magic Formula, Jim Slater Zulu, Altman Z Score",
       "screen_count": 3,
       "score": 4.5,
       "priority": "Medium",
-      "url": "https://www.screener.in/company/WAAREEINDO/"
+      "url": "https://www.screener.in/company/SPARC/"
     },
     {
       "name": "Inox India",
-      "price": "2339",
+      "price": "2380",
       "screens": "Darvas Scan, Swing Pick, High FII + Promoter",
       "screen_count": 3,
       "score": 4.5,
@@ -51,8 +69,17 @@
       "url": "https://www.screener.in/company/INOXINDIA/consolidated/"
     },
     {
+      "name": "Tips Music",
+      "price": "791",
+      "screens": "Driehaus Momentum, Altman Z Score, High FII + Promoter",
+      "screen_count": 3,
+      "score": 4.5,
+      "priority": "Medium",
+      "url": "https://www.screener.in/company/TIPSMUSIC/"
+    },
+    {
       "name": "Motherson Wiring",
-      "price": "41",
+      "price": "42.56",
       "screens": "Crash Recovery, High FII + Promoter",
       "screen_count": 2,
       "score": 4.5,
@@ -60,17 +87,8 @@
       "url": "https://www.screener.in/company/MSUMI/"
     },
     {
-      "name": "Marico",
-      "price": "953",
-      "screens": "Swing Pick, High FII + Promoter",
-      "screen_count": 2,
-      "score": 4.5,
-      "priority": "Medium",
-      "url": "https://www.screener.in/company/MARICO/consolidated/"
-    },
-    {
       "name": "Bharat Electron",
-      "price": "421",
+      "price": "424",
       "screens": "Swing Pick, High FII + Promoter",
       "screen_count": 2,
       "score": 4.5,
@@ -79,7 +97,7 @@
     },
     {
       "name": "Hind.Aeronautics",
-      "price": "5484",
+      "price": "5490",
       "screens": "Swing Pick, High FII + Promoter",
       "screen_count": 2,
       "score": 4.5,
@@ -88,7 +106,7 @@
     },
     {
       "name": "Action Const.Eq.",
-      "price": "1329",
+      "price": "1336",
       "screens": "Swing Pick, High FII + Promoter",
       "screen_count": 2,
       "score": 4.5,
@@ -96,17 +114,8 @@
       "url": "https://www.screener.in/company/ACE/consolidated/"
     },
     {
-      "name": "Pidilite Inds.",
-      "price": "1638",
-      "screens": "Swing Pick, High FII + Promoter",
-      "screen_count": 2,
-      "score": 4.5,
-      "priority": "Medium",
-      "url": "https://www.screener.in/company/PIDILITIND/consolidated/"
-    },
-    {
       "name": "Eicher Motors",
-      "price": "8301",
+      "price": "8328",
       "screens": "Swing Pick, High FII + Promoter",
       "screen_count": 2,
       "score": 4.5,
@@ -114,17 +123,8 @@
       "url": "https://www.screener.in/company/EICHERMOT/consolidated/"
     },
     {
-      "name": "HCL Technologies",
-      "price": "1536",
-      "screens": "Swing Pick, High FII + Promoter",
-      "screen_count": 2,
-      "score": 4.5,
-      "priority": "Medium",
-      "url": "https://www.screener.in/company/HCLTECH/consolidated/"
-    },
-    {
       "name": "GE Power",
-      "price": "533",
+      "price": "525",
       "screens": "High Piotroski, Magic Formula, Jim Slater Zulu",
       "screen_count": 3,
       "score": 4.0,
@@ -133,7 +133,7 @@
     },
     {
       "name": "Multi Comm. Exc.",
-      "price": "4106",
+      "price": "4127",
       "screens": "High Piotroski, Darvas Scan, Driehaus Momentum",
       "screen_count": 3,
       "score": 4.0,
@@ -142,7 +142,7 @@
     },
     {
       "name": "Jeena Sikho",
-      "price": "313",
+      "price": "301",
       "screens": "High Piotroski, Magic Formula, Jim Slater Zulu",
       "screen_count": 3,
       "score": 4.0,
@@ -150,17 +150,8 @@
       "url": "https://www.screener.in/company/JSLL/"
     },
     {
-      "name": "TCS",
-      "price": "2647",
-      "screens": "Magic Formula, High FII + Promoter",
-      "screen_count": 2,
-      "score": 4.0,
-      "priority": "Medium",
-      "url": "https://www.screener.in/company/TCS/consolidated/"
-    },
-    {
       "name": "Sanofi India",
-      "price": "3305",
+      "price": "3285",
       "screens": "Magic Formula, High FII + Promoter",
       "screen_count": 2,
       "score": 4.0,
@@ -168,8 +159,26 @@
       "url": "https://www.screener.in/company/SANOFI/"
     },
     {
+      "name": "Gillette India",
+      "price": "7537",
+      "screens": "Driehaus Momentum, Altman Z Score, Swing Pick",
+      "screen_count": 3,
+      "score": 4.0,
+      "priority": "Medium",
+      "url": "https://www.screener.in/company/GILLETTE/"
+    },
+    {
+      "name": "Gravity (India)",
+      "price": "14.71",
+      "screens": "High Piotroski, Altman Z Score",
+      "screen_count": 2,
+      "score": 3.5,
+      "priority": "Low",
+      "url": "https://www.screener.in/company/532015/"
+    },
+    {
       "name": "P & G Hygiene",
-      "price": "6936",
+      "price": "6860",
       "screens": "High Piotroski, Altman Z Score",
       "screen_count": 2,
       "score": 3.5,
@@ -177,8 +186,17 @@
       "url": "https://www.screener.in/company/PGHH/"
     },
     {
+      "name": "Indosolar",
+      "price": "197",
+      "screens": "High Piotroski, Magic Formula, Altman Z Score",
+      "screen_count": 3,
+      "score": 3.5,
+      "priority": "Low",
+      "url": "https://www.screener.in/company/WAAREEINDO/"
+    },
+    {
       "name": "Shankesh Jewellers",
-      "price": "77",
+      "price": "76.51",
       "screens": "High Piotroski, Magic Formula, Jim Slater Zulu, Quality 40-80",
       "screen_count": 4,
       "score": 3.5,
@@ -186,17 +204,8 @@
       "url": "https://www.screener.in/company/SHANKESH/"
     },
     {
-      "name": "SPARC",
-      "price": "175",
-      "screens": "Magic Formula, Jim Slater Zulu, Altman Z Score",
-      "screen_count": 3,
-      "score": 3.5,
-      "priority": "Low",
-      "url": "https://www.screener.in/company/SPARC/"
-    },
-    {
       "name": "One Global Serv",
-      "price": "380",
+      "price": "378",
       "screens": "Magic Formula, Jim Slater Zulu, Altman Z Score",
       "screen_count": 3,
       "score": 3.5,
@@ -204,53 +213,44 @@
       "url": "https://www.screener.in/company/ONEGLOBAL/"
     },
     {
-      "name": "Tips Music",
-      "price": "766",
+      "name": "P & G Health Ltd",
+      "price": "5748",
       "screens": "Altman Z Score, High FII + Promoter",
       "screen_count": 2,
       "score": 3.5,
       "priority": "Low",
-      "url": "https://www.screener.in/company/TIPSMUSIC/"
+      "url": "https://www.screener.in/company/PGHL/"
     },
     {
-      "name": "Force Motors",
-      "price": "24620",
+      "name": "Marico",
+      "price": "940",
       "screens": "Swing Pick, High FII + Promoter",
       "screen_count": 2,
       "score": 3.5,
       "priority": "Low",
-      "url": "https://www.screener.in/company/FORCEMOT/consolidated/"
+      "url": "https://www.screener.in/company/MARICO/consolidated/"
     },
     {
-      "name": "A B B",
-      "price": "7343",
+      "name": "Pidilite Inds.",
+      "price": "1645",
       "screens": "Swing Pick, High FII + Promoter",
       "screen_count": 2,
       "score": 3.5,
       "priority": "Low",
-      "url": "https://www.screener.in/company/ABB/"
+      "url": "https://www.screener.in/company/PIDILITIND/consolidated/"
     },
     {
-      "name": "Hind. Unilever",
-      "price": "2199",
+      "name": "HCL Technologies",
+      "price": "1521",
       "screens": "Swing Pick, High FII + Promoter",
       "screen_count": 2,
       "score": 3.5,
       "priority": "Low",
-      "url": "https://www.screener.in/company/HINDUNILVR/consolidated/"
-    },
-    {
-      "name": "Goenka Business",
-      "price": "11",
-      "screens": "High Piotroski",
-      "screen_count": 1,
-      "score": 3.0,
-      "priority": "Low",
-      "url": "https://www.screener.in/company/538787/"
+      "url": "https://www.screener.in/company/HCLTECH/consolidated/"
     },
     {
       "name": "Timex Group",
-      "price": "759",
+      "price": "746",
       "screens": "High Piotroski, Darvas Scan, Driehaus Momentum",
       "screen_count": 3,
       "score": 3.0,
@@ -259,7 +259,7 @@
     },
     {
       "name": "GE Vernova T&D",
-      "price": "4156",
+      "price": "4108",
       "screens": "High Piotroski",
       "screen_count": 1,
       "score": 3.0,
@@ -268,7 +268,7 @@
     },
     {
       "name": "Recode Studios",
-      "price": "284",
+      "price": "287",
       "screens": "High Piotroski",
       "screen_count": 1,
       "score": 3.0,
@@ -277,7 +277,7 @@
     },
     {
       "name": "Nexus Surgical",
-      "price": "33",
+      "price": "31.63",
       "screens": "High Piotroski",
       "screen_count": 1,
       "score": 3.0,
@@ -285,8 +285,8 @@
       "url": "https://www.screener.in/company/538874/"
     },
     {
-      "name": "International Gemological Instit",
-      "price": "475",
+      "name": "International Gemological",
+      "price": "462",
       "screens": "High Piotroski",
       "screen_count": 1,
       "score": 3.0,
@@ -295,7 +295,7 @@
     },
     {
       "name": "Vegorama Punjabi",
-      "price": "370",
+      "price": "359",
       "screens": "High Piotroski",
       "screen_count": 1,
       "score": 3.0,
@@ -304,7 +304,7 @@
     },
     {
       "name": "Page Industries",
-      "price": "31475",
+      "price": "31650",
       "screens": "High Piotroski",
       "screen_count": 1,
       "score": 3.0,
@@ -313,7 +313,7 @@
     },
     {
       "name": "Swati Projects",
-      "price": "67",
+      "price": "68.10",
       "screens": "High Piotroski",
       "screen_count": 1,
       "score": 3.0,
@@ -322,7 +322,7 @@
     },
     {
       "name": "HBL Engineering",
-      "price": "745",
+      "price": "746",
       "screens": "High Piotroski",
       "screen_count": 1,
       "score": 3.0,
@@ -340,7 +340,7 @@
     },
     {
       "name": "Ardee Industries",
-      "price": "39",
+      "price": "38.27",
       "screens": "High Piotroski, Magic Formula, Jim Slater Zulu",
       "screen_count": 3,
       "score": 3.0,
@@ -349,7 +349,7 @@
     },
     {
       "name": "Waaree Renewab.",
-      "price": "715",
+      "price": "719",
       "screens": "Magic Formula, Jim Slater Zulu",
       "screen_count": 2,
       "score": 3.0,
@@ -357,26 +357,17 @@
       "url": "https://www.screener.in/company/WAAREERTL/consolidated/"
     },
     {
-      "name": "Websol Energy",
-      "price": "72",
-      "screens": "Magic Formula, Jim Slater Zulu, Driehaus Momentum",
-      "screen_count": 3,
+      "name": "Jindal Poly Inve",
+      "price": "906",
+      "screens": "Magic Formula, Jim Slater Zulu",
+      "screen_count": 2,
       "score": 3.0,
       "priority": "Low",
-      "url": "https://www.screener.in/company/WEBELSOLAR/"
-    },
-    {
-      "name": "Vivid Electromech",
-      "price": "832",
-      "screens": "Magic Formula",
-      "screen_count": 1,
-      "score": 3.0,
-      "priority": "Low",
-      "url": "https://www.screener.in/company/VIVIDEL/"
+      "url": "https://www.screener.in/company/JPOLYINVST/consolidated/"
     },
     {
       "name": "Swaraj Engines",
-      "price": "3495",
+      "price": "3498",
       "screens": "Magic Formula",
       "screen_count": 1,
       "score": 3.0,
@@ -384,17 +375,8 @@
       "url": "https://www.screener.in/company/SWARAJENG/"
     },
     {
-      "name": "Unifinz Capital",
-      "price": "130",
-      "screens": "Magic Formula, Jim Slater Zulu, Driehaus Momentum",
-      "screen_count": 3,
-      "score": 3.0,
-      "priority": "Low",
-      "url": "https://www.screener.in/company/541358/"
-    },
-    {
       "name": "Indian Energy Ex",
-      "price": "111",
+      "price": "109",
       "screens": "Magic Formula",
       "screen_count": 1,
       "score": 3.0,
@@ -402,26 +384,17 @@
       "url": "https://www.screener.in/company/IEX/"
     },
     {
-      "name": "Deepa Jewellers",
-      "price": "183",
+      "name": "Viviana Power",
+      "price": "648",
       "screens": "Magic Formula, Jim Slater Zulu",
       "screen_count": 2,
       "score": 3.0,
       "priority": "Low",
-      "url": "https://www.screener.in/company/DEEPA/"
-    },
-    {
-      "name": "Kernex Microsys.",
-      "price": "1532",
-      "screens": "Magic Formula, Jim Slater Zulu",
-      "screen_count": 2,
-      "score": 3.0,
-      "priority": "Low",
-      "url": "https://www.screener.in/company/KERNEX/consolidated/"
+      "url": "https://www.screener.in/company/VIVIANA/"
     },
     {
       "name": "Aditya Infotech",
-      "price": "4309",
+      "price": "4410",
       "screens": "Darvas Scan, High FII + Promoter",
       "screen_count": 2,
       "score": 3.0,
@@ -429,17 +402,35 @@
       "url": "https://www.screener.in/company/CPPLUS/consolidated/"
     },
     {
-      "name": "Engineers India",
-      "price": "307",
+      "name": "Force Motors",
+      "price": "25650",
       "screens": "High FII + Promoter",
       "screen_count": 1,
       "score": 3.0,
       "priority": "Low",
-      "url": "https://www.screener.in/company/ENGINERSIN/consolidated/"
+      "url": "https://www.screener.in/company/FORCEMOT/consolidated/"
+    },
+    {
+      "name": "A B B",
+      "price": "7420",
+      "screens": "High FII + Promoter",
+      "screen_count": 1,
+      "score": 3.0,
+      "priority": "Low",
+      "url": "https://www.screener.in/company/ABB/"
+    },
+    {
+      "name": "Lupin",
+      "price": "2115",
+      "screens": "High FII + Promoter",
+      "screen_count": 1,
+      "score": 3.0,
+      "priority": "Low",
+      "url": "https://www.screener.in/company/LUPIN/consolidated/"
     },
     {
       "name": "Fiem Industries",
-      "price": "2107",
+      "price": "2104",
       "screens": "High FII + Promoter",
       "screen_count": 1,
       "score": 3.0,
@@ -447,26 +438,8 @@
       "url": "https://www.screener.in/company/FIEMIND/consolidated/"
     },
     {
-      "name": "Gravity (India)",
-      "price": "15",
-      "screens": "High Piotroski, Altman Z Score",
-      "screen_count": 2,
-      "score": 2.5,
-      "priority": "Low",
-      "url": "https://www.screener.in/company/532015/"
-    },
-    {
-      "name": "TPI India",
-      "price": "13",
-      "screens": "High Piotroski, Altman Z Score",
-      "screen_count": 2,
-      "score": 2.5,
-      "priority": "Low",
-      "url": "https://www.screener.in/company/500421/"
-    },
-    {
       "name": "Abbott India",
-      "price": "27345",
+      "price": "27370",
       "screens": "Driehaus Momentum, Swing Pick",
       "screen_count": 2,
       "score": 2.5,
@@ -474,35 +447,26 @@
       "url": "https://www.screener.in/company/ABBOTINDIA/"
     },
     {
-      "name": "Swastika Infra",
-      "price": "190",
+      "name": "Schaeffler India",
+      "price": "3779",
       "screens": "Crash Recovery",
       "screen_count": 1,
       "score": 2.5,
       "priority": "Low",
-      "url": "https://www.screener.in/company/SWASTIKAIN/"
+      "url": "https://www.screener.in/company/SCHAEFFLER/"
     },
     {
-      "name": "Supriya Lifesci.",
-      "price": "712",
+      "name": "DC Infotech",
+      "price": "339",
       "screens": "Crash Recovery",
       "screen_count": 1,
       "score": 2.5,
       "priority": "Low",
-      "url": "https://www.screener.in/company/SUPRIYA/"
-    },
-    {
-      "name": "DOMS Industries",
-      "price": "2320",
-      "screens": "Crash Recovery",
-      "screen_count": 1,
-      "score": 2.5,
-      "priority": "Low",
-      "url": "https://www.screener.in/company/DOMS/consolidated/"
+      "url": "https://www.screener.in/company/DCI/"
     },
     {
       "name": "Cellecor Gadgets",
-      "price": "31",
+      "price": "32.60",
       "screens": "Crash Recovery",
       "screen_count": 1,
       "score": 2.5,
@@ -510,17 +474,62 @@
       "url": "https://www.screener.in/company/CELLECOR/"
     },
     {
-      "name": "Forbes Precision",
-      "price": "147",
+      "name": "Bikaji Foods",
+      "price": "508",
       "screens": "Crash Recovery",
       "screen_count": 1,
       "score": 2.5,
       "priority": "Low",
-      "url": "https://www.screener.in/company/544186/"
+      "url": "https://www.screener.in/company/BIKAJI/"
+    },
+    {
+      "name": "Pace Digitek",
+      "price": "170",
+      "screens": "Crash Recovery",
+      "screen_count": 1,
+      "score": 2.5,
+      "priority": "Low",
+      "url": "https://www.screener.in/company/PACEDIGITK/consolidated/"
+    },
+    {
+      "name": "Campus Activewe.",
+      "price": "212",
+      "screens": "Crash Recovery",
+      "screen_count": 1,
+      "score": 2.5,
+      "priority": "Low",
+      "url": "https://www.screener.in/company/CAMPUS/"
+    },
+    {
+      "name": "EIH Assoc.Hotels",
+      "price": "301",
+      "screens": "Crash Recovery",
+      "screen_count": 1,
+      "score": 2.5,
+      "priority": "Low",
+      "url": "https://www.screener.in/company/EIHAHOTELS/"
+    },
+    {
+      "name": "Sunshield Chem.",
+      "price": "950",
+      "screens": "Crash Recovery",
+      "screen_count": 1,
+      "score": 2.5,
+      "priority": "Low",
+      "url": "https://www.screener.in/company/SUNSHIEL/"
+    },
+    {
+      "name": "I O C L",
+      "price": "146",
+      "screens": "Crash Recovery",
+      "screen_count": 1,
+      "score": 2.5,
+      "priority": "Low",
+      "url": "https://www.screener.in/company/IOC/consolidated/"
     },
     {
       "name": "IFB Industries",
-      "price": "1202",
+      "price": "1209",
       "screens": "Crash Recovery",
       "screen_count": 1,
       "score": 2.5,
@@ -528,17 +537,53 @@
       "url": "https://www.screener.in/company/IFBIND/"
     },
     {
-      "name": "eMudhra",
+      "name": "Natco Pharma",
+      "price": "846",
+      "screens": "Crash Recovery",
+      "screen_count": 1,
+      "score": 2.5,
+      "priority": "Low",
+      "url": "https://www.screener.in/company/NATCOPHARM/consolidated/"
+    },
+    {
+      "name": "Iris Clothings",
+      "price": "57.49",
+      "screens": "Crash Recovery",
+      "screen_count": 1,
+      "score": 2.5,
+      "priority": "Low",
+      "url": "https://www.screener.in/company/IRISDOREME/"
+    },
+    {
+      "name": "Hindustan Foods",
       "price": "558",
       "screens": "Crash Recovery",
       "screen_count": 1,
       "score": 2.5,
       "priority": "Low",
-      "url": "https://www.screener.in/company/EMUDHRA/consolidated/"
+      "url": "https://www.screener.in/company/HNDFDS/consolidated/"
+    },
+    {
+      "name": "Permanent Magnet",
+      "price": "1261",
+      "screens": "Crash Recovery",
+      "screen_count": 1,
+      "score": 2.5,
+      "priority": "Low",
+      "url": "https://www.screener.in/company/PERMAGN/consolidated/"
+    },
+    {
+      "name": "Sharda Motor",
+      "price": "1166",
+      "screens": "Swing Pick",
+      "screen_count": 1,
+      "score": 2.5,
+      "priority": "Low",
+      "url": "https://www.screener.in/company/SHARDAMOTR/consolidated/"
     },
     {
       "name": "Saatvik Green",
-      "price": "433",
+      "price": "420",
       "screens": "Swing Pick",
       "screen_count": 1,
       "score": 2.5,
@@ -546,26 +591,26 @@
       "url": "https://www.screener.in/company/SAATVIKGL/consolidated/"
     },
     {
-      "name": "Banco Products",
-      "price": "798",
+      "name": "Krishna Defence",
+      "price": "1447",
       "screens": "Swing Pick",
       "screen_count": 1,
       "score": 2.5,
       "priority": "Low",
-      "url": "https://www.screener.in/company/BANCOINDIA/consolidated/"
+      "url": "https://www.screener.in/company/KRISHNADEF/"
     },
     {
-      "name": "Macpower CNC",
-      "price": "2504",
-      "screens": "Swing Pick",
+      "name": "TPI India",
+      "price": "12.08",
+      "screens": "High Piotroski",
       "screen_count": 1,
-      "score": 2.5,
+      "score": 2.0,
       "priority": "Low",
-      "url": "https://www.screener.in/company/MACPOWER/"
+      "url": "https://www.screener.in/company/500421/"
     },
     {
       "name": "Golden Legand Ls",
-      "price": "5",
+      "price": "5.39",
       "screens": "High Piotroski",
       "screen_count": 1,
       "score": 2.0,
@@ -573,8 +618,17 @@
       "url": "https://www.screener.in/company/509024/"
     },
     {
+      "name": "Goenka Business",
+      "price": "11.02",
+      "screens": "High Piotroski",
+      "screen_count": 1,
+      "score": 2.0,
+      "priority": "Low",
+      "url": "https://www.screener.in/company/538787/"
+    },
+    {
       "name": "Hindustan Zinc",
-      "price": "541",
+      "price": "531",
       "screens": "High Piotroski, Magic Formula",
       "screen_count": 2,
       "score": 2.0,
@@ -583,7 +637,7 @@
     },
     {
       "name": "Tenneco Clean",
-      "price": "496",
+      "price": "489",
       "screens": "High Piotroski",
       "screen_count": 1,
       "score": 2.0,
@@ -592,7 +646,7 @@
     },
     {
       "name": "Kanohar Elect.",
-      "price": "964",
+      "price": "948",
       "screens": "High Piotroski",
       "screen_count": 1,
       "score": 2.0,
@@ -601,7 +655,7 @@
     },
     {
       "name": "Rajasthan Securities",
-      "price": "72",
+      "price": "73.97",
       "screens": "Magic Formula, Driehaus Momentum",
       "screen_count": 2,
       "score": 2.0,
@@ -610,7 +664,7 @@
     },
     {
       "name": "Emkay Tools",
-      "price": "1138",
+      "price": "1111",
       "screens": "Magic Formula",
       "screen_count": 1,
       "score": 2.0,
@@ -618,17 +672,35 @@
       "url": "https://www.screener.in/company/ETL/"
     },
     {
-      "name": "Jindal Poly Inve",
-      "price": "918",
+      "name": "Websol Energy",
+      "price": "68.98",
       "screens": "Magic Formula, Jim Slater Zulu",
       "screen_count": 2,
       "score": 2.0,
       "priority": "Low",
-      "url": "https://www.screener.in/company/JPOLYINVST/consolidated/"
+      "url": "https://www.screener.in/company/WEBELSOLAR/"
+    },
+    {
+      "name": "Vivid Electromech",
+      "price": "839",
+      "screens": "Magic Formula",
+      "screen_count": 1,
+      "score": 2.0,
+      "priority": "Low",
+      "url": "https://www.screener.in/company/VIVIDEL/"
+    },
+    {
+      "name": "Unifinz Capital",
+      "price": "120",
+      "screens": "Magic Formula, Jim Slater Zulu",
+      "screen_count": 2,
+      "score": 2.0,
+      "priority": "Low",
+      "url": "https://www.screener.in/company/541358/"
     },
     {
       "name": "Crizac",
-      "price": "153",
+      "price": "147",
       "screens": "Magic Formula",
       "screen_count": 1,
       "score": 2.0,
@@ -636,17 +708,17 @@
       "url": "https://www.screener.in/company/CRIZAC/consolidated/"
     },
     {
-      "name": "Viviana Power",
-      "price": "676",
+      "name": "Deepa Jewellers",
+      "price": "179",
       "screens": "Magic Formula, Jim Slater Zulu",
       "screen_count": 2,
       "score": 2.0,
       "priority": "Low",
-      "url": "https://www.screener.in/company/VIVIANA/"
+      "url": "https://www.screener.in/company/DEEPA/"
     },
     {
       "name": "Accelya Solution",
-      "price": "955",
+      "price": "962",
       "screens": "Magic Formula",
       "screen_count": 1,
       "score": 2.0,
@@ -654,35 +726,44 @@
       "url": "https://www.screener.in/company/ACCELYA/consolidated/"
     },
     {
-      "name": "Rubicon Research",
-      "price": "1980",
-      "screens": "Darvas Scan, High FII + Promoter",
+      "name": "Kernex Microsys.",
+      "price": "1509",
+      "screens": "Magic Formula, Jim Slater Zulu",
       "screen_count": 2,
       "score": 2.0,
       "priority": "Low",
-      "url": "https://www.screener.in/company/RUBICON/consolidated/"
+      "url": "https://www.screener.in/company/KERNEX/consolidated/"
     },
     {
-      "name": "HDFC AMC",
-      "price": "2682",
+      "name": "Solar Industries",
+      "price": "19875",
       "screens": "Driehaus Momentum, High FII + Promoter",
       "screen_count": 2,
       "score": 2.0,
       "priority": "Low",
-      "url": "https://www.screener.in/company/HDFCAMC/"
+      "url": "https://www.screener.in/company/SOLARINDS/consolidated/"
     },
     {
-      "name": "P & G Health Ltd",
-      "price": "5790",
+      "name": "Cemindia Project",
+      "price": "1286",
       "screens": "High FII + Promoter",
       "screen_count": 1,
       "score": 2.0,
       "priority": "Low",
-      "url": "https://www.screener.in/company/PGHL/"
+      "url": "https://www.screener.in/company/CEMPRO/consolidated/"
+    },
+    {
+      "name": "Engineers India",
+      "price": "308",
+      "screens": "High FII + Promoter",
+      "screen_count": 1,
+      "score": 2.0,
+      "priority": "Low",
+      "url": "https://www.screener.in/company/ENGINERSIN/consolidated/"
     },
     {
       "name": "LTM",
-      "price": "4435",
+      "price": "4439",
       "screens": "High FII + Promoter",
       "screen_count": 1,
       "score": 2.0,
@@ -691,7 +772,7 @@
     },
     {
       "name": "Jyothy Labs",
-      "price": "202",
+      "price": "203",
       "screens": "High FII + Promoter",
       "screen_count": 1,
       "score": 2.0,
@@ -699,17 +780,17 @@
       "url": "https://www.screener.in/company/JYOTHYLAB/"
     },
     {
-      "name": "Emami",
-      "price": "408",
-      "screens": "High FII + Promoter",
-      "screen_count": 1,
-      "score": 2.0,
+      "name": "Cupid",
+      "price": "438",
+      "screens": "Darvas Scan, Swing Pick",
+      "screen_count": 2,
+      "score": 1.5,
       "priority": "Low",
-      "url": "https://www.screener.in/company/EMAMILTD/consolidated/"
+      "url": "https://www.screener.in/company/CUPID/"
     },
     {
       "name": "Corona Remedies",
-      "price": "2686",
+      "price": "2714",
       "screens": "Darvas Scan, Swing Pick",
       "screen_count": 2,
       "score": 1.5,
@@ -718,7 +799,7 @@
     },
     {
       "name": "Quality Power El",
-      "price": "1709",
+      "price": "1643",
       "screens": "Darvas Scan, Swing Pick",
       "screen_count": 2,
       "score": 1.5,
@@ -726,8 +807,17 @@
       "url": "https://www.screener.in/company/QPOWER/consolidated/"
     },
     {
+      "name": "Adon Agro",
+      "price": "98.99",
+      "screens": "Jim Slater Zulu, Altman Z Score",
+      "screen_count": 2,
+      "score": 1.5,
+      "priority": "Low",
+      "url": "https://www.screener.in/company/544809/"
+    },
+    {
       "name": "Sigma Solve",
-      "price": "41",
+      "price": "40.57",
       "screens": "Jim Slater Zulu, Quality 40-80",
       "screen_count": 2,
       "score": 1.5,
@@ -735,17 +825,17 @@
       "url": "https://www.screener.in/company/SIGMA/consolidated/"
     },
     {
-      "name": "Gillette India",
-      "price": "7383",
-      "screens": "Driehaus Momentum, Altman Z Score",
+      "name": "SBI Funds Management",
+      "price": "528",
+      "screens": "Driehaus Momentum, Crash Recovery",
       "screen_count": 2,
       "score": 1.5,
       "priority": "Low",
-      "url": "https://www.screener.in/company/GILLETTE/"
+      "url": "https://www.screener.in/company/SBIFUNDS/consolidated/"
     },
     {
       "name": "D.P. Abhushan",
-      "price": "2050",
+      "price": "2052",
       "screens": "Driehaus Momentum, Swing Pick",
       "screen_count": 2,
       "score": 1.5,
@@ -754,7 +844,7 @@
     },
     {
       "name": "SRM Energy Ltd",
-      "price": "26",
+      "price": "25.87",
       "screens": "Altman Z Score",
       "screen_count": 1,
       "score": 1.5,
@@ -763,7 +853,7 @@
     },
     {
       "name": "Eureka Industrie",
-      "price": "11",
+      "price": "11.35",
       "screens": "Altman Z Score",
       "screen_count": 1,
       "score": 1.5,
@@ -772,7 +862,7 @@
     },
     {
       "name": "Magnus Steel",
-      "price": "26",
+      "price": "24.42",
       "screens": "Altman Z Score",
       "screen_count": 1,
       "score": 1.5,
@@ -780,17 +870,8 @@
       "url": "https://www.screener.in/company/517320/"
     },
     {
-      "name": "Rap Corp",
-      "price": "34",
-      "screens": "Altman Z Score",
-      "screen_count": 1,
-      "score": 1.5,
-      "priority": "Low",
-      "url": "https://www.screener.in/company/531583/"
-    },
-    {
       "name": "Ksolves India",
-      "price": "205",
+      "price": "204",
       "screens": "Altman Z Score",
       "screen_count": 1,
       "score": 1.5,
@@ -798,31 +879,13 @@
       "url": "https://www.screener.in/company/KSOLVES/consolidated/"
     },
     {
-      "name": "Harig Crankshaft",
-      "price": "61",
-      "screens": "Altman Z Score",
-      "screen_count": 1,
-      "score": 1.5,
-      "priority": "Low",
-      "url": "https://www.screener.in/company/500178/"
-    },
-    {
       "name": "Tikona Communication",
-      "price": "49",
+      "price": "51.63",
       "screens": "Altman Z Score",
       "screen_count": 1,
       "score": 1.5,
       "priority": "Low",
       "url": "https://www.screener.in/company/TIKONA/"
-    },
-    {
-      "name": "Galaxy Supermarket",
-      "price": "16",
-      "screens": "Altman Z Score",
-      "screen_count": 1,
-      "score": 1.5,
-      "priority": "Low",
-      "url": "https://www.screener.in/company/506186/"
     },
     {
       "name": "Simca Advertis.",
@@ -834,8 +897,17 @@
       "url": "https://www.screener.in/company/SIMCA/"
     },
     {
+      "name": "Colgate-Palmoliv",
+      "price": "1690",
+      "screens": "Altman Z Score",
+      "screen_count": 1,
+      "score": 1.5,
+      "priority": "Low",
+      "url": "https://www.screener.in/company/COLPAL/"
+    },
+    {
       "name": "MPF Systems",
-      "price": "30",
+      "price": "31.35",
       "screens": "Altman Z Score",
       "screen_count": 1,
       "score": 1.5,
@@ -853,7 +925,7 @@
     },
     {
       "name": "Omega Ag Seeds",
-      "price": "9",
+      "price": "9.15",
       "screens": "Altman Z Score",
       "screen_count": 1,
       "score": 1.5,
@@ -861,62 +933,62 @@
       "url": "https://www.screener.in/company/519479/"
     },
     {
-      "name": "Sanofi Consumer",
-      "price": "3592",
+      "name": "Nestle India",
+      "price": "1287",
       "screens": "Altman Z Score",
       "screen_count": 1,
       "score": 1.5,
       "priority": "Low",
-      "url": "https://www.screener.in/company/SANOFICONR/"
+      "url": "https://www.screener.in/company/NESTLEIND/"
     },
     {
-      "name": "Jubilant Agri",
-      "price": "1908",
+      "name": "SKM Egg Prod.",
+      "price": "251",
       "screens": "Crash Recovery",
       "screen_count": 1,
       "score": 1.5,
       "priority": "Low",
-      "url": "https://www.screener.in/company/JUBLCPL/consolidated/"
+      "url": "https://www.screener.in/company/SKMEGGPROD/consolidated/"
     },
     {
-      "name": "Jyoti Resins",
-      "price": "979",
+      "name": "H P C L",
+      "price": "390",
       "screens": "Crash Recovery",
       "screen_count": 1,
       "score": 1.5,
       "priority": "Low",
-      "url": "https://www.screener.in/company/JYOTIRES/"
+      "url": "https://www.screener.in/company/HINDPETRO/consolidated/"
     },
     {
-      "name": "Chembond Chemic.",
-      "price": "232",
+      "name": "Coromandel Inter",
+      "price": "2050",
       "screens": "Crash Recovery",
       "screen_count": 1,
       "score": 1.5,
       "priority": "Low",
-      "url": "https://www.screener.in/company/CHEMBONDCH/consolidated/"
+      "url": "https://www.screener.in/company/COROMANDEL/consolidated/"
     },
     {
-      "name": "AGI Infra",
-      "price": "351",
+      "name": "Indraprastha Gas",
+      "price": "150",
       "screens": "Crash Recovery",
       "screen_count": 1,
       "score": 1.5,
       "priority": "Low",
-      "url": "https://www.screener.in/company/AGIIL/consolidated/"
+      "url": "https://www.screener.in/company/IGL/consolidated/"
     },
     {
-      "name": "Sundram Fasten.",
-      "price": "1074",
+      "name": "Gravita India",
+      "price": "1500",
       "screens": "Crash Recovery",
       "screen_count": 1,
       "score": 1.5,
       "priority": "Low",
-      "url": "https://www.screener.in/company/SUNDRMFAST/consolidated/"
+      "url": "https://www.screener.in/company/GRAVITA/consolidated/"
     },
     {
       "name": "Umiya Mobile",
-      "price": "77",
+      "price": "77.30",
       "screens": "Quality 40-80",
       "screen_count": 1,
       "score": 1.5,
@@ -924,17 +996,8 @@
       "url": "https://www.screener.in/company/544464/"
     },
     {
-      "name": "NMDC",
-      "price": "67",
-      "screens": "Quality 40-80",
-      "screen_count": 1,
-      "score": 1.5,
-      "priority": "Low",
-      "url": "https://www.screener.in/company/NMDC/consolidated/"
-    },
-    {
       "name": "Bizotic Commer.",
-      "price": "75",
+      "price": "75.20",
       "screens": "Quality 40-80",
       "screen_count": 1,
       "score": 1.5,
@@ -943,7 +1006,7 @@
     },
     {
       "name": "Star Imaging",
-      "price": "64",
+      "price": "63.50",
       "screens": "Quality 40-80",
       "screen_count": 1,
       "score": 1.5,
@@ -951,17 +1014,26 @@
       "url": "https://www.screener.in/company/544482/consolidated/"
     },
     {
-      "name": "Hexagon Nutri.",
-      "price": "61",
+      "name": "Radhika Jeweltec",
+      "price": "56.88",
       "screens": "Quality 40-80",
       "screen_count": 1,
       "score": 1.5,
       "priority": "Low",
-      "url": "https://www.screener.in/company/HEXAGON/"
+      "url": "https://www.screener.in/company/RADHIKAJWE/"
+    },
+    {
+      "name": "Shri Techtex",
+      "price": "69.20",
+      "screens": "Quality 40-80",
+      "screen_count": 1,
+      "score": 1.5,
+      "priority": "Low",
+      "url": "https://www.screener.in/company/SHRITECH/"
     },
     {
       "name": "Mahendra Realtor",
-      "price": "53",
+      "price": "52.80",
       "screens": "Quality 40-80",
       "screen_count": 1,
       "score": 1.5,
@@ -969,17 +1041,8 @@
       "url": "https://www.screener.in/company/MRIL/"
     },
     {
-      "name": "Emerald Finance",
-      "price": "51",
-      "screens": "Quality 40-80",
-      "screen_count": 1,
-      "score": 1.5,
-      "priority": "Low",
-      "url": "https://www.screener.in/company/538882/consolidated/"
-    },
-    {
       "name": "Sera Investments",
-      "price": "73",
+      "price": "72.96",
       "screens": "Quality 40-80",
       "screen_count": 1,
       "score": 1.5,
@@ -987,26 +1050,80 @@
       "url": "https://www.screener.in/company/512399/"
     },
     {
-      "name": "Plaza Wires",
-      "price": "48",
+      "name": "Clear Secured",
+      "price": "61.00",
       "screens": "Quality 40-80",
       "screen_count": 1,
       "score": 1.5,
       "priority": "Low",
-      "url": "https://www.screener.in/company/PLAZACABLE/"
+      "url": "https://www.screener.in/company/CSSL/consolidated/"
     },
     {
-      "name": "Krishna Defence",
-      "price": "1488",
+      "name": "Sonam",
+      "price": "65.22",
+      "screens": "Quality 40-80",
+      "screen_count": 1,
+      "score": 1.5,
+      "priority": "Low",
+      "url": "https://www.screener.in/company/SONAMLTD/"
+    },
+    {
+      "name": "Excelsoft Tech.",
+      "price": "71.53",
+      "screens": "Quality 40-80",
+      "screen_count": 1,
+      "score": 1.5,
+      "priority": "Low",
+      "url": "https://www.screener.in/company/EXCELSOFT/consolidated/"
+    },
+    {
+      "name": "S D Retail",
+      "price": "71.20",
+      "screens": "Quality 40-80",
+      "screen_count": 1,
+      "score": 1.5,
+      "priority": "Low",
+      "url": "https://www.screener.in/company/SDREAMS/"
+    },
+    {
+      "name": "Spectrum Talent",
+      "price": "54.00",
+      "screens": "Quality 40-80",
+      "screen_count": 1,
+      "score": 1.5,
+      "priority": "Low",
+      "url": "https://www.screener.in/company/SPECTSTM/consolidated/"
+    },
+    {
+      "name": "Zelio E-Mobility",
+      "price": "1273",
       "screens": "Swing Pick",
       "screen_count": 1,
       "score": 1.5,
       "priority": "Low",
-      "url": "https://www.screener.in/company/KRISHNADEF/"
+      "url": "https://www.screener.in/company/544563/"
+    },
+    {
+      "name": "Life Insurance",
+      "price": "412",
+      "screens": "Swing Pick",
+      "screen_count": 1,
+      "score": 1.5,
+      "priority": "Low",
+      "url": "https://www.screener.in/company/LICI/consolidated/"
+    },
+    {
+      "name": "Banco Products",
+      "price": "772",
+      "screens": "Swing Pick",
+      "screen_count": 1,
+      "score": 1.5,
+      "priority": "Low",
+      "url": "https://www.screener.in/company/BANCOINDIA/consolidated/"
     },
     {
       "name": "Technocraft Ven.",
-      "price": "563",
+      "price": "556",
       "screens": "Swing Pick",
       "screen_count": 1,
       "score": 1.5,
@@ -1015,7 +1132,7 @@
     },
     {
       "name": "Anthem Bioscienc",
-      "price": "1022",
+      "price": "1024",
       "screens": "Swing Pick",
       "screen_count": 1,
       "score": 1.5,
@@ -1024,7 +1141,7 @@
     },
     {
       "name": "Raghav Product.",
-      "price": "2138",
+      "price": "2151",
       "screens": "Swing Pick",
       "screen_count": 1,
       "score": 1.5,
@@ -1032,98 +1149,89 @@
       "url": "https://www.screener.in/company/RPEL/consolidated/"
     },
     {
-      "name": "Shaily Engineer.",
-      "price": "3526",
-      "screens": "Swing Pick",
-      "screen_count": 1,
-      "score": 1.5,
-      "priority": "Low",
-      "url": "https://www.screener.in/company/SHAILY/"
-    },
-    {
-      "name": "Yash Highvoltage",
-      "price": "1382",
-      "screens": "Swing Pick",
-      "screen_count": 1,
-      "score": 1.5,
-      "priority": "Low",
-      "url": "https://www.screener.in/company/544310/"
-    },
-    {
-      "name": "Cupid",
-      "price": "465",
+      "name": "Shukra Medtech",
+      "price": "107",
       "screens": "Darvas Scan",
       "screen_count": 1,
       "score": 1.0,
       "priority": "Low",
-      "url": "https://www.screener.in/company/CUPID/"
+      "url": "https://www.screener.in/company/SHUKRAMED/consolidated/"
     },
     {
-      "name": "Acutaas Chemical",
-      "price": "4250",
+      "name": "Shreeji Ship. Gl",
+      "price": "900",
       "screens": "Darvas Scan",
       "screen_count": 1,
       "score": 1.0,
       "priority": "Low",
-      "url": "https://www.screener.in/company/ACUTAAS/consolidated/"
+      "url": "https://www.screener.in/company/SHREEJISPG/consolidated/"
     },
     {
-      "name": "Sudeep Pharma",
-      "price": "1524",
+      "name": "Neuland Labs.",
+      "price": "23110",
       "screens": "Darvas Scan",
       "screen_count": 1,
       "score": 1.0,
       "priority": "Low",
-      "url": "https://www.screener.in/company/SUDEEPPHRM/consolidated/"
+      "url": "https://www.screener.in/company/NEULANDLAB/consolidated/"
     },
     {
-      "name": "Shivalik Bimetal",
-      "price": "1263",
+      "name": "Menon Bearings",
+      "price": "354",
       "screens": "Darvas Scan",
       "screen_count": 1,
       "score": 1.0,
       "priority": "Low",
-      "url": "https://www.screener.in/company/SBCL/consolidated/"
+      "url": "https://www.screener.in/company/MENONBE/consolidated/"
     },
     {
-      "name": "Data Pattern",
-      "price": "4693",
+      "name": "Syncom Formul.",
+      "price": "28.10",
       "screens": "Darvas Scan",
       "screen_count": 1,
       "score": 1.0,
       "priority": "Low",
-      "url": "https://www.screener.in/company/DATAPATTNS/"
+      "url": "https://www.screener.in/company/SYNCOMF/"
     },
     {
-      "name": "Black Box",
-      "price": "1076",
+      "name": "Coforge",
+      "price": "2286",
       "screens": "Darvas Scan",
       "screen_count": 1,
       "score": 1.0,
       "priority": "Low",
-      "url": "https://www.screener.in/company/BBOX/consolidated/"
+      "url": "https://www.screener.in/company/COFORGE/consolidated/"
     },
     {
-      "name": "KSH International",
-      "price": "1103",
+      "name": "Agarwal Toughene",
+      "price": "195",
       "screens": "Darvas Scan",
       "screen_count": 1,
       "score": 1.0,
       "priority": "Low",
-      "url": "https://www.screener.in/company/KSHINTL/"
+      "url": "https://www.screener.in/company/AGARWALTUF/"
     },
     {
-      "name": "Jyoti CNC Auto.",
-      "price": "1194",
+      "name": "Shri Ahimsa",
+      "price": "498",
       "screens": "Darvas Scan",
       "screen_count": 1,
       "score": 1.0,
       "priority": "Low",
-      "url": "https://www.screener.in/company/JYOTICNC/consolidated/"
+      "url": "https://www.screener.in/company/SHRIAHIMSA/"
+    },
+    {
+      "name": "Divi's Lab.",
+      "price": "12895",
+      "screens": "Darvas Scan",
+      "screen_count": 1,
+      "score": 1.0,
+      "priority": "Low",
+      "url": "https://www.screener.in/company/DIVISLAB/consolidated/"
     },
     {
       "name": "Ravita Engineering",
-      "price": "105",
+      "price": "101",
       "screens": "Jim Slater Zulu",
       "screen_count": 1,
       "score": 1.0,
@@ -1131,17 +1239,8 @@
       "url": "https://www.screener.in/company/RAVITA/"
     },
     {
-      "name": "Career Point Edu",
-      "price": "179",
-      "screens": "Jim Slater Zulu",
-      "screen_count": 1,
-      "score": 1.0,
-      "priority": "Low",
-      "url": "https://www.screener.in/company/CPEDU/"
-    },
-    {
       "name": "Rajesh Power",
-      "price": "767",
+      "price": "749",
       "screens": "Jim Slater Zulu",
       "screen_count": 1,
       "score": 1.0,
@@ -1158,17 +1257,8 @@
       "url": "https://www.screener.in/company/EPWINDIA/consolidated/"
     },
     {
-      "name": "Emmvee Photovol.",
-      "price": "261",
-      "screens": "Jim Slater Zulu",
-      "screen_count": 1,
-      "score": 1.0,
-      "priority": "Low",
-      "url": "https://www.screener.in/company/EMMVEE/consolidated/"
-    },
-    {
       "name": "Connplex Cinemas",
-      "price": "219",
+      "price": "225",
       "screens": "Jim Slater Zulu",
       "screen_count": 1,
       "score": 1.0,
@@ -1185,35 +1275,17 @@
       "url": "https://www.screener.in/company/SAVY/"
     },
     {
-      "name": "GHV Infra",
-      "price": "290",
+      "name": "BSE",
+      "price": "4119",
       "screens": "Driehaus Momentum",
       "screen_count": 1,
       "score": 1.0,
       "priority": "Low",
-      "url": "https://www.screener.in/company/505504/"
-    },
-    {
-      "name": "Garden Reach Sh.",
-      "price": "2223",
-      "screens": "Driehaus Momentum",
-      "screen_count": 1,
-      "score": 1.0,
-      "priority": "Low",
-      "url": "https://www.screener.in/company/GRSE/"
-    },
-    {
-      "name": "Solar Industries",
-      "price": "20025",
-      "screens": "Driehaus Momentum",
-      "screen_count": 1,
-      "score": 1.0,
-      "priority": "Low",
-      "url": "https://www.screener.in/company/SOLARINDS/consolidated/"
+      "url": "https://www.screener.in/company/BSE/consolidated/"
     },
     {
       "name": "Nisus Finance",
-      "price": "200",
+      "price": "201",
       "screens": "Driehaus Momentum",
       "screen_count": 1,
       "score": 1.0,
@@ -1222,7 +1294,7 @@
     },
     {
       "name": "Netweb Technol.",
-      "price": "4372",
+      "price": "4388",
       "screens": "Driehaus Momentum",
       "screen_count": 1,
       "score": 1.0,
@@ -1230,17 +1302,17 @@
       "url": "https://www.screener.in/company/NETWEB/"
     },
     {
-      "name": "Purple Wave Info",
-      "price": "722",
-      "screens": "Driehaus Momentum",
+      "name": "Rap Corp",
+      "price": "33.49",
+      "screens": "Altman Z Score",
       "screen_count": 1,
-      "score": 1.0,
+      "score": 0.5,
       "priority": "Low",
-      "url": "https://www.screener.in/company/544627/"
+      "url": "https://www.screener.in/company/531583/"
     },
     {
       "name": "ICICI AMC",
-      "price": "2889",
+      "price": "2914",
       "screens": "Altman Z Score",
       "screen_count": 1,
       "score": 0.5,
@@ -1248,17 +1320,8 @@
       "url": "https://www.screener.in/company/ICICIAMC/"
     },
     {
-      "name": "Colgate-Palmoliv",
-      "price": "1726",
-      "screens": "Altman Z Score",
-      "screen_count": 1,
-      "score": 0.5,
-      "priority": "Low",
-      "url": "https://www.screener.in/company/COLPAL/"
-    },
-    {
       "name": "Infrax Renewable",
-      "price": "146",
+      "price": "153",
       "screens": "Altman Z Score",
       "screen_count": 1,
       "score": 0.5,
@@ -1266,8 +1329,17 @@
       "url": "https://www.screener.in/company/544919/"
     },
     {
+      "name": "Sanofi Consumer",
+      "price": "3639",
+      "screens": "Altman Z Score",
+      "screen_count": 1,
+      "score": 0.5,
+      "priority": "Low",
+      "url": "https://www.screener.in/company/SANOFICONR/"
+    },
+    {
       "name": "Vans Electroengineerings",
-      "price": "666",
+      "price": "653",
       "screens": "Altman Z Score",
       "screen_count": 1,
       "score": 0.5,
@@ -1276,7 +1348,7 @@
     },
     {
       "name": "SMR Jewels",
-      "price": "71",
+      "price": "73.00",
       "screens": "Quality 40-80",
       "screen_count": 1,
       "score": 0.5,
@@ -1285,7 +1357,7 @@
     },
     {
       "name": "GenXAI Analytics",
-      "price": "74",
+      "price": "76.40",
       "screens": "Quality 40-80",
       "screen_count": 1,
       "score": 0.5,
@@ -1293,26 +1365,35 @@
       "url": "https://www.screener.in/company/GENXAI/consolidated/"
     },
     {
-      "name": "Radhika Jeweltec",
-      "price": "57",
+      "name": "NMDC",
+      "price": "66.18",
       "screens": "Quality 40-80",
       "screen_count": 1,
       "score": 0.5,
       "priority": "Low",
-      "url": "https://www.screener.in/company/RADHIKAJWE/"
+      "url": "https://www.screener.in/company/NMDC/consolidated/"
     },
     {
-      "name": "Shri Techtex",
-      "price": "69",
+      "name": "Hexagon Nutri.",
+      "price": "61.37",
       "screens": "Quality 40-80",
       "screen_count": 1,
       "score": 0.5,
       "priority": "Low",
-      "url": "https://www.screener.in/company/SHRITECH/"
+      "url": "https://www.screener.in/company/HEXAGON/"
+    },
+    {
+      "name": "Emerald Finance",
+      "price": "50.88",
+      "screens": "Quality 40-80",
+      "screen_count": 1,
+      "score": 0.5,
+      "priority": "Low",
+      "url": "https://www.screener.in/company/538882/consolidated/"
     },
     {
       "name": "Retaggio Indust.",
-      "price": "71",
+      "price": "70.75",
       "screens": "Quality 40-80",
       "screen_count": 1,
       "score": 0.5,
@@ -1320,17 +1401,8 @@
       "url": "https://www.screener.in/company/544391/"
     },
     {
-      "name": "Clear Secured",
-      "price": "64",
-      "screens": "Quality 40-80",
-      "screen_count": 1,
-      "score": 0.5,
-      "priority": "Low",
-      "url": "https://www.screener.in/company/CSSL/consolidated/"
-    },
-    {
       "name": "Jay Bee Laminati",
-      "price": "59",
+      "price": "59.10",
       "screens": "Quality 40-80",
       "screen_count": 1,
       "score": 0.5,
@@ -1338,35 +1410,8 @@
       "url": "https://www.screener.in/company/JAYBEE/"
     },
     {
-      "name": "Shalibhadra Fin.",
-      "price": "79",
-      "screens": "Quality 40-80",
-      "screen_count": 1,
-      "score": 0.5,
-      "priority": "Low",
-      "url": "https://www.screener.in/company/SAHLIBHFI/"
-    },
-    {
-      "name": "Sonam",
-      "price": "65",
-      "screens": "Quality 40-80",
-      "screen_count": 1,
-      "score": 0.5,
-      "priority": "Low",
-      "url": "https://www.screener.in/company/SONAMLTD/"
-    },
-    {
-      "name": "Excelsoft Tech.",
-      "price": "75",
-      "screens": "Quality 40-80",
-      "screen_count": 1,
-      "score": 0.5,
-      "priority": "Low",
-      "url": "https://www.screener.in/company/EXCELSOFT/consolidated/"
-    },
-    {
       "name": "Lords Mark Industries",
-      "price": "62",
+      "price": "59.83",
       "screens": "Quality 40-80",
       "screen_count": 1,
       "score": 0.5,
@@ -1374,17 +1419,8 @@
       "url": "https://www.screener.in/company/501261/"
     },
     {
-      "name": "Brigade Hotel",
-      "price": "52",
-      "screens": "Quality 40-80",
-      "screen_count": 1,
-      "score": 0.5,
-      "priority": "Low",
-      "url": "https://www.screener.in/company/BRIGHOTEL/consolidated/"
-    },
-    {
       "name": "Rubfila Intl.",
-      "price": "61",
+      "price": "60.63",
       "screens": "Quality 40-80",
       "screen_count": 1,
       "score": 0.5,
@@ -1392,35 +1428,53 @@
       "url": "https://www.screener.in/company/RUBFILA/"
     },
     {
-      "name": "S D Retail",
-      "price": "73",
+      "name": "Plaza Wires",
+      "price": "48.43",
       "screens": "Quality 40-80",
       "screen_count": 1,
       "score": 0.5,
       "priority": "Low",
-      "url": "https://www.screener.in/company/SDREAMS/"
+      "url": "https://www.screener.in/company/PLAZACABLE/"
     },
     {
-      "name": "Shukra Medtech",
-      "price": "106",
+      "name": "Acutaas Chemical",
+      "price": "4282",
       "screens": "Darvas Scan",
       "screen_count": 1,
       "score": 0.0,
       "priority": "Low",
-      "url": "https://www.screener.in/company/SHUKRAMED/consolidated/"
+      "url": "https://www.screener.in/company/ACUTAAS/consolidated/"
     },
     {
-      "name": "Shreeji Ship. Gl",
-      "price": "923",
+      "name": "Shaily Engineer.",
+      "price": "3518",
       "screens": "Darvas Scan",
       "screen_count": 1,
       "score": 0.0,
       "priority": "Low",
-      "url": "https://www.screener.in/company/SHREEJISPG/consolidated/"
+      "url": "https://www.screener.in/company/SHAILY/"
+    },
+    {
+      "name": "Rubicon Research",
+      "price": "1999",
+      "screens": "Darvas Scan",
+      "screen_count": 1,
+      "score": 0.0,
+      "priority": "Low",
+      "url": "https://www.screener.in/company/RUBICON/consolidated/"
+    },
+    {
+      "name": "Sudeep Pharma",
+      "price": "1524",
+      "screens": "Darvas Scan",
+      "screen_count": 1,
+      "score": 0.0,
+      "priority": "Low",
+      "url": "https://www.screener.in/company/SUDEEPPHRM/consolidated/"
     },
     {
       "name": "Krishana Phosch.",
-      "price": "248",
+      "price": "242",
       "screens": "Darvas Scan",
       "screen_count": 1,
       "score": 0.0,
@@ -1428,8 +1482,17 @@
       "url": "https://www.screener.in/company/KRISHANA/"
     },
     {
+      "name": "Shivalik Bimetal",
+      "price": "1219",
+      "screens": "Darvas Scan",
+      "screen_count": 1,
+      "score": 0.0,
+      "priority": "Low",
+      "url": "https://www.screener.in/company/SBCL/consolidated/"
+    },
+    {
       "name": "Indo-MIM",
-      "price": "1440",
+      "price": "1430",
       "screens": "Darvas Scan",
       "screen_count": 1,
       "score": 0.0,
@@ -1437,17 +1500,8 @@
       "url": "https://www.screener.in/company/INDOMIM/consolidated/"
     },
     {
-      "name": "Coforge",
-      "price": "2269",
-      "screens": "Darvas Scan",
-      "screen_count": 1,
-      "score": 0.0,
-      "priority": "Low",
-      "url": "https://www.screener.in/company/COFORGE/consolidated/"
-    },
-    {
       "name": "Riyaasat Life",
-      "price": "110",
+      "price": "106",
       "screens": "Darvas Scan",
       "screen_count": 1,
       "score": 0.0,
@@ -1456,7 +1510,7 @@
     },
     {
       "name": "Guj. Inject(Ker)",
-      "price": "14",
+      "price": "14.00",
       "screens": "Darvas Scan",
       "screen_count": 1,
       "score": 0.0,
@@ -1464,35 +1518,8 @@
       "url": "https://www.screener.in/company/524238/"
     },
     {
-      "name": "Divi's Lab.",
-      "price": "12721",
-      "screens": "Darvas Scan",
-      "screen_count": 1,
-      "score": 0.0,
-      "priority": "Low",
-      "url": "https://www.screener.in/company/DIVISLAB/consolidated/"
-    },
-    {
-      "name": "Bhatia Communic.",
-      "price": "43",
-      "screens": "Darvas Scan",
-      "screen_count": 1,
-      "score": 0.0,
-      "priority": "Low",
-      "url": "https://www.screener.in/company/540956/"
-    },
-    {
-      "name": "Sri Lotus",
-      "price": "235",
-      "screens": "Darvas Scan",
-      "screen_count": 1,
-      "score": 0.0,
-      "priority": "Low",
-      "url": "https://www.screener.in/company/LOTUSDEV/consolidated/"
-    },
-    {
       "name": "SHRI NIWAS L& F.",
-      "price": "49",
+      "price": "50.97",
       "screens": "Jim Slater Zulu, Driehaus Momentum",
       "screen_count": 2,
       "score": 0.0,
@@ -1500,17 +1527,8 @@
       "url": "https://www.screener.in/company/538897/"
     },
     {
-      "name": "Adon Agro",
-      "price": "98",
-      "screens": "Jim Slater Zulu",
-      "screen_count": 1,
-      "score": 0.0,
-      "priority": "Low",
-      "url": "https://www.screener.in/company/544809/"
-    },
-    {
       "name": "Complete Sports and Management",
-      "price": "174",
+      "price": "175",
       "screens": "Jim Slater Zulu",
       "screen_count": 1,
       "score": 0.0,
@@ -1518,8 +1536,26 @@
       "url": "https://www.screener.in/company/544900/"
     },
     {
+      "name": "Career Point Edu",
+      "price": "179",
+      "screens": "Jim Slater Zulu",
+      "screen_count": 1,
+      "score": 0.0,
+      "priority": "Low",
+      "url": "https://www.screener.in/company/CPEDU/"
+    },
+    {
+      "name": "Emmvee Photovol.",
+      "price": "247",
+      "screens": "Jim Slater Zulu",
+      "screen_count": 1,
+      "score": 0.0,
+      "priority": "Low",
+      "url": "https://www.screener.in/company/EMMVEE/consolidated/"
+    },
+    {
       "name": "String Metaverse",
-      "price": "8",
+      "price": "7.28",
       "screens": "Jim Slater Zulu",
       "screen_count": 1,
       "score": 0.0,
@@ -1527,26 +1563,8 @@
       "url": "https://www.screener.in/company/534535/consolidated/"
     },
     {
-      "name": "BSE",
-      "price": "4085",
-      "screens": "Driehaus Momentum",
-      "screen_count": 1,
-      "score": 0.0,
-      "priority": "Low",
-      "url": "https://www.screener.in/company/BSE/consolidated/"
-    },
-    {
-      "name": "SBI Funds Management",
-      "price": "516",
-      "screens": "Driehaus Momentum",
-      "screen_count": 1,
-      "score": 0.0,
-      "priority": "Low",
-      "url": "https://www.screener.in/company/SBIFUNDS/consolidated/"
-    },
-    {
       "name": "Nidhi Granites",
-      "price": "304",
+      "price": "296",
       "screens": "Driehaus Momentum",
       "screen_count": 1,
       "score": 0.0,
@@ -1555,7 +1573,7 @@
     },
     {
       "name": "Frontier Springs",
-      "price": "1475",
+      "price": "1455",
       "screens": "Driehaus Momentum",
       "screen_count": 1,
       "score": 0.0,
@@ -1563,8 +1581,35 @@
       "url": "https://www.screener.in/company/FRONTSP/"
     },
     {
+      "name": "GHV Infra",
+      "price": "288",
+      "screens": "Driehaus Momentum",
+      "screen_count": 1,
+      "score": 0.0,
+      "priority": "Low",
+      "url": "https://www.screener.in/company/505504/"
+    },
+    {
+      "name": "Nippon Life Ind.",
+      "price": "1061",
+      "screens": "Driehaus Momentum",
+      "screen_count": 1,
+      "score": 0.0,
+      "priority": "Low",
+      "url": "https://www.screener.in/company/NAM-INDIA/consolidated/"
+    },
+    {
+      "name": "Garden Reach Sh.",
+      "price": "2200",
+      "screens": "Driehaus Momentum",
+      "screen_count": 1,
+      "score": 0.0,
+      "priority": "Low",
+      "url": "https://www.screener.in/company/GRSE/"
+    },
+    {
       "name": "Sunshine Picture",
-      "price": "594",
+      "price": "597",
       "screens": "Driehaus Momentum",
       "screen_count": 1,
       "score": 0.0,
@@ -1572,8 +1617,17 @@
       "url": "https://www.screener.in/company/SUNSHINE/"
     },
     {
+      "name": "Cospower Engine.",
+      "price": "3185",
+      "screens": "Driehaus Momentum",
+      "screen_count": 1,
+      "score": 0.0,
+      "priority": "Low",
+      "url": "https://www.screener.in/company/543172/"
+    },
+    {
       "name": "R M Drip & Sprin",
-      "price": "19",
+      "price": "19.13",
       "screens": "Driehaus Momentum",
       "screen_count": 1,
       "score": 0.0,
@@ -1581,13 +1635,13 @@
       "url": "https://www.screener.in/company/RMDRIP/"
     },
     {
-      "name": "Valiant Commun.",
-      "price": "1578",
+      "name": "Purple Wave Info",
+      "price": "708",
       "screens": "Driehaus Momentum",
       "screen_count": 1,
       "score": 0.0,
       "priority": "Low",
-      "url": "https://www.screener.in/company/526775/consolidated/"
+      "url": "https://www.screener.in/company/544627/"
     }
   ]
 }
