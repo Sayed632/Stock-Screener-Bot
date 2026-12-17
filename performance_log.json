@@ -100258,5 +100258,37 @@
     "score": 3.0,
     "priority": "Low",
     "logged_at": "2026-12-17 10:25:03"
+  },
+  {
+    "date": "2026-12-17",
+    "name": "ITC",
+    "entry_price": 304.4,
+    "screens": [
+      "Swing"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "name": "SBILIFE",
+    "entry_price": 1812.5,
+    "screens": [
+      "Swing"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "name": "VBL",
+    "entry_price": 433.0,
+    "screens": [
+      "Swing"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "name": "KPITTECH",
+    "entry_price": 554.0,
+    "screens": [
+      "Swing"
+    ]
   }
 ]
