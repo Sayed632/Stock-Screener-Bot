@@ -102912,5 +102912,37 @@
     "score": 3.0,
     "priority": "Low",
     "logged_at": "2026-12-18 09:59:56"
+  },
+  {
+    "date": "2026-12-18",
+    "name": "SBIN",
+    "entry_price": 1112.0,
+    "screens": [
+      "Swing"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "name": "BAJFINANCE",
+    "entry_price": 1088.0,
+    "screens": [
+      "Swing"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "name": "NTPC",
+    "entry_price": 322.55,
+    "screens": [
+      "Swing"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "name": "IOC",
+    "entry_price": 145.0,
+    "screens": [
+      "Swing"
+    ]
   }
 ]
