@@ -108113,5 +108113,2658 @@
     "score": 2.0,
     "priority": "Low",
     "logged_at": "2026-12-22 10:41:50"
+  },
+  {
+    "name": "Gravity (India)",
+    "date": "2026-12-23",
+    "entry_price": "13.30",
+    "screens": [
+      "High Piotroski",
+      "Altman Z Score"
+    ],
+    "tags": [],
+    "score": 2.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:43:31"
+  },
+  {
+    "name": "P & G Hygiene",
+    "date": "2026-12-23",
+    "entry_price": "6635",
+    "screens": [
+      "High Piotroski",
+      "Altman Z Score"
+    ],
+    "tags": [],
+    "score": 2.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:43:32"
+  },
+  {
+    "name": "Indosolar",
+    "date": "2026-12-23",
+    "entry_price": "159",
+    "screens": [
+      "High Piotroski",
+      "Magic Formula",
+      "Altman Z Score"
+    ],
+    "tags": [
+      "\ud83d\udd25 Multi-Screen",
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 4.5,
+    "priority": "Medium",
+    "logged_at": "2026-12-23 10:43:32"
+  },
+  {
+    "name": "TPI India",
+    "date": "2026-12-23",
+    "entry_price": "18.03",
+    "screens": [
+      "High Piotroski"
+    ],
+    "tags": [
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 3.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:43:33"
+  },
+  {
+    "name": "Golden Legand Ls",
+    "date": "2026-12-23",
+    "entry_price": "5.39",
+    "screens": [
+      "High Piotroski"
+    ],
+    "tags": [],
+    "score": 2.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:43:33"
+  },
+  {
+    "name": "Goenka Business",
+    "date": "2026-12-23",
+    "entry_price": "11.07",
+    "screens": [
+      "High Piotroski"
+    ],
+    "tags": [],
+    "score": 2.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:43:33"
+  },
+  {
+    "name": "Timex Group",
+    "date": "2026-12-23",
+    "entry_price": "714",
+    "screens": [
+      "High Piotroski"
+    ],
+    "tags": [
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 3.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:43:34"
+  },
+  {
+    "name": "GE Power",
+    "date": "2026-12-23",
+    "entry_price": "499",
+    "screens": [
+      "High Piotroski",
+      "Magic Formula"
+    ],
+    "tags": [
+      "\u26a0\ufe0f News-"
+    ],
+    "score": 2.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:43:34"
+  },
+  {
+    "name": "GE Vernova T&D",
+    "date": "2026-12-23",
+    "entry_price": "4117",
+    "screens": [
+      "High Piotroski"
+    ],
+    "tags": [
+      "\u26a0\ufe0f News-"
+    ],
+    "score": 2.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:43:35"
+  },
+  {
+    "name": "Recode Studios",
+    "date": "2026-12-23",
+    "entry_price": "274",
+    "screens": [
+      "High Piotroski"
+    ],
+    "tags": [],
+    "score": 2.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:43:35"
+  },
+  {
+    "name": "Multi Comm. Exc.",
+    "date": "2026-12-23",
+    "entry_price": "3994",
+    "screens": [
+      "High Piotroski",
+      "Driehaus Momentum"
+    ],
+    "tags": [],
+    "score": 2.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:43:36"
+  },
+  {
+    "name": "Nexus Surgical",
+    "date": "2026-12-23",
+    "entry_price": "31.50",
+    "screens": [
+      "High Piotroski"
+    ],
+    "tags": [],
+    "score": 2.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:43:36"
+  },
+  {
+    "name": "Hindustan Zinc",
+    "date": "2026-12-23",
+    "entry_price": "533",
+    "screens": [
+      "High Piotroski",
+      "Magic Formula"
+    ],
+    "tags": [
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 3.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:43:37"
+  },
+  {
+    "name": "International Gemological",
+    "date": "2026-12-23",
+    "entry_price": "474",
+    "screens": [
+      "High Piotroski"
+    ],
+    "tags": [
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 3.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:43:37"
+  },
+  {
+    "name": "Vegorama Punjabi",
+    "date": "2026-12-23",
+    "entry_price": "380",
+    "screens": [
+      "High Piotroski"
+    ],
+    "tags": [],
+    "score": 2.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:43:37"
+  },
+  {
+    "name": "Meta Tech Ventures",
+    "date": "2026-12-23",
+    "entry_price": "61.37",
+    "screens": [
+      "High Piotroski"
+    ],
+    "tags": [],
+    "score": 2.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:43:38"
+  },
+  {
+    "name": "Jeena Sikho",
+    "date": "2026-12-23",
+    "entry_price": "300",
+    "screens": [
+      "High Piotroski",
+      "Magic Formula",
+      "Jim Slater Zulu"
+    ],
+    "tags": [
+      "\ud83d\udd25 Multi-Screen",
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 4.0,
+    "priority": "Medium",
+    "logged_at": "2026-12-23 10:43:38"
+  },
+  {
+    "name": "Page Industries",
+    "date": "2026-12-23",
+    "entry_price": "29620",
+    "screens": [
+      "High Piotroski"
+    ],
+    "tags": [
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 3.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:43:39"
+  },
+  {
+    "name": "Glaxosmi. Pharma",
+    "date": "2026-12-23",
+    "entry_price": "2734",
+    "screens": [
+      "High Piotroski"
+    ],
+    "tags": [
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 3.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:43:39"
+  },
+  {
+    "name": "Tenneco Clean",
+    "date": "2026-12-23",
+    "entry_price": "462",
+    "screens": [
+      "High Piotroski"
+    ],
+    "tags": [
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 3.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:43:40"
+  },
+  {
+    "name": "HBL Engineering",
+    "date": "2026-12-23",
+    "entry_price": "713",
+    "screens": [
+      "High Piotroski"
+    ],
+    "tags": [],
+    "score": 2.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:43:40"
+  },
+  {
+    "name": "Anand Rathi Wea.",
+    "date": "2026-12-23",
+    "entry_price": "2535",
+    "screens": [
+      "High Piotroski",
+      "Driehaus Momentum",
+      "Swing Pick"
+    ],
+    "tags": [
+      "\ud83d\udcc8 Swing",
+      "\ud83d\udd25 Multi-Screen",
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 5.5,
+    "priority": "Medium",
+    "logged_at": "2026-12-23 10:43:41"
+  },
+  {
+    "name": "Kanohar Elect.",
+    "date": "2026-12-23",
+    "entry_price": "920",
+    "screens": [
+      "High Piotroski"
+    ],
+    "tags": [],
+    "score": 2.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:43:41"
+  },
+  {
+    "name": "Shankesh Jewellers",
+    "date": "2026-12-23",
+    "entry_price": "67.33",
+    "screens": [
+      "High Piotroski",
+      "Magic Formula",
+      "Quality 40-80"
+    ],
+    "tags": [
+      "\ud83d\udc8e 40-80",
+      "\ud83d\udd25 Multi-Screen",
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 4.5,
+    "priority": "Medium",
+    "logged_at": "2026-12-23 10:43:42"
+  },
+  {
+    "name": "Ardee Industries",
+    "date": "2026-12-23",
+    "entry_price": "35.71",
+    "screens": [
+      "High Piotroski",
+      "Magic Formula"
+    ],
+    "tags": [],
+    "score": 2.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:43:42"
+  },
+  {
+    "name": "SPARC",
+    "date": "2026-12-23",
+    "entry_price": "167",
+    "screens": [
+      "Magic Formula",
+      "Altman Z Score"
+    ],
+    "tags": [
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 3.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:43:42"
+  },
+  {
+    "name": "One Global Serv",
+    "date": "2026-12-23",
+    "entry_price": "365",
+    "screens": [
+      "Magic Formula",
+      "Altman Z Score"
+    ],
+    "tags": [],
+    "score": 2.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:43:43"
+  },
+  {
+    "name": "Waaree Renewab.",
+    "date": "2026-12-23",
+    "entry_price": "634",
+    "screens": [
+      "Magic Formula"
+    ],
+    "tags": [
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 3.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:43:43"
+  },
+  {
+    "name": "Rajasthan Securities",
+    "date": "2026-12-23",
+    "entry_price": "74.30",
+    "screens": [
+      "Magic Formula",
+      "Driehaus Momentum"
+    ],
+    "tags": [],
+    "score": 2.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:43:44"
+  },
+  {
+    "name": "Emkay Tools",
+    "date": "2026-12-23",
+    "entry_price": "1175",
+    "screens": [
+      "Magic Formula"
+    ],
+    "tags": [],
+    "score": 2.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:43:44"
+  },
+  {
+    "name": "Jindal Poly Inve",
+    "date": "2026-12-23",
+    "entry_price": "1049",
+    "screens": [
+      "Magic Formula",
+      "Jim Slater Zulu",
+      "Driehaus Momentum"
+    ],
+    "tags": [
+      "\ud83d\udd25 Multi-Screen",
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 4.0,
+    "priority": "Medium",
+    "logged_at": "2026-12-23 10:43:45"
+  },
+  {
+    "name": "Websol Energy",
+    "date": "2026-12-23",
+    "entry_price": "65.90",
+    "screens": [
+      "Magic Formula",
+      "Jim Slater Zulu"
+    ],
+    "tags": [
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 3.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:43:45"
+  },
+  {
+    "name": "TCS",
+    "date": "2026-12-23",
+    "entry_price": "2494",
+    "screens": [
+      "Magic Formula",
+      "High FII + Promoter"
+    ],
+    "tags": [
+      "\ud83c\udfdb High FII + Promoter",
+      "\u26a0\ufe0f News-"
+    ],
+    "score": 4.0,
+    "priority": "Medium",
+    "logged_at": "2026-12-23 10:43:46"
+  },
+  {
+    "name": "Castrol India",
+    "date": "2026-12-23",
+    "entry_price": "190",
+    "screens": [
+      "Magic Formula"
+    ],
+    "tags": [],
+    "score": 2.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:43:46"
+  },
+  {
+    "name": "Vivid Electromech",
+    "date": "2026-12-23",
+    "entry_price": "828",
+    "screens": [
+      "Magic Formula"
+    ],
+    "tags": [
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 3.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:43:46"
+  },
+  {
+    "name": "Swaraj Engines",
+    "date": "2026-12-23",
+    "entry_price": "3509",
+    "screens": [
+      "Magic Formula",
+      "Driehaus Momentum",
+      "Crash Recovery"
+    ],
+    "tags": [
+      "\ud83d\ude80 Recovery",
+      "\ud83d\udd25 Multi-Screen"
+    ],
+    "score": 4.5,
+    "priority": "Medium",
+    "logged_at": "2026-12-23 10:43:47"
+  },
+  {
+    "name": "Sanofi India",
+    "date": "2026-12-23",
+    "entry_price": "3344",
+    "screens": [
+      "Magic Formula",
+      "High FII + Promoter"
+    ],
+    "tags": [
+      "\ud83c\udfdb High FII + Promoter",
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 5.0,
+    "priority": "Medium",
+    "logged_at": "2026-12-23 10:43:47"
+  },
+  {
+    "name": "Unifinz Capital",
+    "date": "2026-12-23",
+    "entry_price": "119",
+    "screens": [
+      "Magic Formula",
+      "Jim Slater Zulu"
+    ],
+    "tags": [],
+    "score": 2.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:43:47"
+  },
+  {
+    "name": "Crizac",
+    "date": "2026-12-23",
+    "entry_price": "139",
+    "screens": [
+      "Magic Formula"
+    ],
+    "tags": [],
+    "score": 2.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:43:48"
+  },
+  {
+    "name": "Indian Energy Ex",
+    "date": "2026-12-23",
+    "entry_price": "108",
+    "screens": [
+      "Magic Formula"
+    ],
+    "tags": [
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 3.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:43:48"
+  },
+  {
+    "name": "Deepa Jewellers",
+    "date": "2026-12-23",
+    "entry_price": "172",
+    "screens": [
+      "Magic Formula"
+    ],
+    "tags": [],
+    "score": 2.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:43:49"
+  },
+  {
+    "name": "Viviana Power",
+    "date": "2026-12-23",
+    "entry_price": "681",
+    "screens": [
+      "Magic Formula",
+      "Jim Slater Zulu"
+    ],
+    "tags": [
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 3.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:43:49"
+  },
+  {
+    "name": "Accelya Solution",
+    "date": "2026-12-23",
+    "entry_price": "949",
+    "screens": [
+      "Magic Formula"
+    ],
+    "tags": [],
+    "score": 2.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:43:49"
+  },
+  {
+    "name": "Elitecon Inter.",
+    "date": "2026-12-23",
+    "entry_price": "3.97",
+    "screens": [
+      "Magic Formula"
+    ],
+    "tags": [],
+    "score": 2.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:43:50"
+  },
+  {
+    "name": "Shukra Medtech",
+    "date": "2026-12-23",
+    "entry_price": "108",
+    "screens": [
+      "Darvas Scan"
+    ],
+    "tags": [
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 1.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:43:50"
+  },
+  {
+    "name": "Metalic Technoforge",
+    "date": "2026-12-23",
+    "entry_price": "171",
+    "screens": [
+      "Darvas Scan"
+    ],
+    "tags": [],
+    "score": 0.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:43:51"
+  },
+  {
+    "name": "Sedemac Mechatro",
+    "date": "2026-12-23",
+    "entry_price": "3728",
+    "screens": [
+      "Darvas Scan",
+      "Driehaus Momentum"
+    ],
+    "tags": [],
+    "score": 0.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:43:51"
+  },
+  {
+    "name": "Inox India",
+    "date": "2026-12-23",
+    "entry_price": "2728",
+    "screens": [
+      "Darvas Scan",
+      "Driehaus Momentum",
+      "High FII + Promoter"
+    ],
+    "tags": [
+      "\ud83c\udfdb High FII + Promoter",
+      "\ud83d\udd25 Multi-Screen",
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 4.0,
+    "priority": "Medium",
+    "logged_at": "2026-12-23 10:43:52"
+  },
+  {
+    "name": "Quality Power El",
+    "date": "2026-12-23",
+    "entry_price": "1695",
+    "screens": [
+      "Darvas Scan",
+      "Swing Pick"
+    ],
+    "tags": [
+      "\ud83d\udcc8 Swing"
+    ],
+    "score": 1.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:43:52"
+  },
+  {
+    "name": "Acutaas Chemical",
+    "date": "2026-12-23",
+    "entry_price": "4535",
+    "screens": [
+      "Darvas Scan"
+    ],
+    "tags": [
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 1.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:43:53"
+  },
+  {
+    "name": "Raghav Product.",
+    "date": "2026-12-23",
+    "entry_price": "1980",
+    "screens": [
+      "Darvas Scan"
+    ],
+    "tags": [
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 1.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:43:53"
+  },
+  {
+    "name": "Shaily Engineer.",
+    "date": "2026-12-23",
+    "entry_price": "3858",
+    "screens": [
+      "Darvas Scan"
+    ],
+    "tags": [],
+    "score": 0.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:43:53"
+  },
+  {
+    "name": "Yash Highvoltage",
+    "date": "2026-12-23",
+    "entry_price": "1284",
+    "screens": [
+      "Darvas Scan"
+    ],
+    "tags": [],
+    "score": 0.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:43:54"
+  },
+  {
+    "name": "Aditya Infotech",
+    "date": "2026-12-23",
+    "entry_price": "4427",
+    "screens": [
+      "Darvas Scan",
+      "High FII + Promoter"
+    ],
+    "tags": [
+      "\ud83c\udfdb High FII + Promoter"
+    ],
+    "score": 2.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:43:54"
+  },
+  {
+    "name": "Rubicon Research",
+    "date": "2026-12-23",
+    "entry_price": "2150",
+    "screens": [
+      "Darvas Scan",
+      "Swing Pick",
+      "High FII + Promoter"
+    ],
+    "tags": [
+      "\ud83d\udcc8 Swing",
+      "\ud83c\udfdb High FII + Promoter",
+      "\ud83d\udd25 Multi-Screen",
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 5.5,
+    "priority": "Medium",
+    "logged_at": "2026-12-23 10:43:55"
+  },
+  {
+    "name": "Sudeep Pharma",
+    "date": "2026-12-23",
+    "entry_price": "1485",
+    "screens": [
+      "Darvas Scan",
+      "Swing Pick"
+    ],
+    "tags": [
+      "\ud83d\udcc8 Swing",
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 2.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:43:55"
+  },
+  {
+    "name": "Shreeji Ship. Gl",
+    "date": "2026-12-23",
+    "entry_price": "913",
+    "screens": [
+      "Darvas Scan"
+    ],
+    "tags": [],
+    "score": 0.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:43:56"
+  },
+  {
+    "name": "Krishana Phosch.",
+    "date": "2026-12-23",
+    "entry_price": "247",
+    "screens": [
+      "Darvas Scan"
+    ],
+    "tags": [],
+    "score": 0.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:43:56"
+  },
+  {
+    "name": "Shivalik Bimetal",
+    "date": "2026-12-23",
+    "entry_price": "1163",
+    "screens": [
+      "Darvas Scan"
+    ],
+    "tags": [],
+    "score": 0.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:43:56"
+  },
+  {
+    "name": "Centum Electron",
+    "date": "2026-12-23",
+    "entry_price": "5422",
+    "screens": [
+      "Darvas Scan"
+    ],
+    "tags": [],
+    "score": 0.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:43:57"
+  },
+  {
+    "name": "Menon Bearings",
+    "date": "2026-12-23",
+    "entry_price": "384",
+    "screens": [
+      "Darvas Scan"
+    ],
+    "tags": [],
+    "score": 0.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:43:57"
+  },
+  {
+    "name": "Indo-MIM",
+    "date": "2026-12-23",
+    "entry_price": "1589",
+    "screens": [
+      "Darvas Scan",
+      "Swing Pick"
+    ],
+    "tags": [
+      "\ud83d\udcc8 Swing"
+    ],
+    "score": 1.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:43:58"
+  },
+  {
+    "name": "Syncom Formul.",
+    "date": "2026-12-23",
+    "entry_price": "31.24",
+    "screens": [
+      "Darvas Scan"
+    ],
+    "tags": [
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 1.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:43:58"
+  },
+  {
+    "name": "Coforge",
+    "date": "2026-12-23",
+    "entry_price": "2286",
+    "screens": [
+      "Darvas Scan"
+    ],
+    "tags": [
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 1.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:43:58"
+  },
+  {
+    "name": "Guj. Inject(Ker)",
+    "date": "2026-12-23",
+    "entry_price": "13.80",
+    "screens": [
+      "Darvas Scan"
+    ],
+    "tags": [
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 1.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:43:59"
+  },
+  {
+    "name": "Divi's Lab.",
+    "date": "2026-12-23",
+    "entry_price": "12925",
+    "screens": [
+      "Darvas Scan"
+    ],
+    "tags": [
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 1.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:43:59"
+  },
+  {
+    "name": "Data Pattern",
+    "date": "2026-12-23",
+    "entry_price": "5220",
+    "screens": [
+      "Darvas Scan"
+    ],
+    "tags": [],
+    "score": 0.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:00"
+  },
+  {
+    "name": "Black Box",
+    "date": "2026-12-23",
+    "entry_price": "1082",
+    "screens": [
+      "Darvas Scan"
+    ],
+    "tags": [
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 1.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:00"
+  },
+  {
+    "name": "Bosch",
+    "date": "2026-12-23",
+    "entry_price": "3265",
+    "screens": [
+      "Darvas Scan"
+    ],
+    "tags": [
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 1.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:01"
+  },
+  {
+    "name": "SHRI NIWAS L& F.",
+    "date": "2026-12-23",
+    "entry_price": "47.18",
+    "screens": [
+      "Jim Slater Zulu",
+      "Driehaus Momentum"
+    ],
+    "tags": [],
+    "score": 0.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:01"
+  },
+  {
+    "name": "Adon Agro",
+    "date": "2026-12-23",
+    "entry_price": "90.03",
+    "screens": [
+      "Jim Slater Zulu",
+      "Altman Z Score"
+    ],
+    "tags": [],
+    "score": 0.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:01"
+  },
+  {
+    "name": "Complete Sports and Management",
+    "date": "2026-12-23",
+    "entry_price": "185",
+    "screens": [
+      "Jim Slater Zulu"
+    ],
+    "tags": [],
+    "score": 0.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:02"
+  },
+  {
+    "name": "Vectras Enprocon",
+    "date": "2026-12-23",
+    "entry_price": "106",
+    "screens": [
+      "Jim Slater Zulu"
+    ],
+    "tags": [],
+    "score": 0.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:02"
+  },
+  {
+    "name": "Career Point Edu",
+    "date": "2026-12-23",
+    "entry_price": "168",
+    "screens": [
+      "Jim Slater Zulu"
+    ],
+    "tags": [],
+    "score": 0.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:03"
+  },
+  {
+    "name": "Rajesh Power",
+    "date": "2026-12-23",
+    "entry_price": "725",
+    "screens": [
+      "Jim Slater Zulu"
+    ],
+    "tags": [
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 1.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:03"
+  },
+  {
+    "name": "Sunlite Recycli.",
+    "date": "2026-12-23",
+    "entry_price": "405",
+    "screens": [
+      "Jim Slater Zulu"
+    ],
+    "tags": [],
+    "score": 0.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:04"
+  },
+  {
+    "name": "String Metaverse",
+    "date": "2026-12-23",
+    "entry_price": "6.69",
+    "screens": [
+      "Jim Slater Zulu"
+    ],
+    "tags": [
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 1.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:04"
+  },
+  {
+    "name": "Connplex Cinemas",
+    "date": "2026-12-23",
+    "entry_price": "211",
+    "screens": [
+      "Jim Slater Zulu"
+    ],
+    "tags": [
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 1.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:04"
+  },
+  {
+    "name": "Savy Infra",
+    "date": "2026-12-23",
+    "entry_price": "130",
+    "screens": [
+      "Jim Slater Zulu"
+    ],
+    "tags": [],
+    "score": 0.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:05"
+  },
+  {
+    "name": "Nityas Gems & Jewellery",
+    "date": "2026-12-23",
+    "entry_price": "59.00",
+    "screens": [
+      "Jim Slater Zulu"
+    ],
+    "tags": [],
+    "score": 0.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:05"
+  },
+  {
+    "name": "Om Power Transmission",
+    "date": "2026-12-23",
+    "entry_price": "137",
+    "screens": [
+      "Jim Slater Zulu"
+    ],
+    "tags": [],
+    "score": 0.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:05"
+  },
+  {
+    "name": "Apex Ecotech",
+    "date": "2026-12-23",
+    "entry_price": "198",
+    "screens": [
+      "Jim Slater Zulu"
+    ],
+    "tags": [],
+    "score": 0.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:06"
+  },
+  {
+    "name": "Sahana Systems",
+    "date": "2026-12-23",
+    "entry_price": "1052",
+    "screens": [
+      "Jim Slater Zulu"
+    ],
+    "tags": [
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 1.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:06"
+  },
+  {
+    "name": "Natl. Aluminium",
+    "date": "2026-12-23",
+    "entry_price": "293",
+    "screens": [
+      "Jim Slater Zulu"
+    ],
+    "tags": [
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 1.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:07"
+  },
+  {
+    "name": "ACE Alpha Tech",
+    "date": "2026-12-23",
+    "entry_price": "141",
+    "screens": [
+      "Jim Slater Zulu"
+    ],
+    "tags": [],
+    "score": 0.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:07"
+  },
+  {
+    "name": "Shankara Buildpro",
+    "date": "2026-12-23",
+    "entry_price": "160",
+    "screens": [
+      "Jim Slater Zulu"
+    ],
+    "tags": [],
+    "score": 0.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:07"
+  },
+  {
+    "name": "Adisoft Technol.",
+    "date": "2026-12-23",
+    "entry_price": "233",
+    "screens": [
+      "Jim Slater Zulu"
+    ],
+    "tags": [],
+    "score": 0.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:08"
+  },
+  {
+    "name": "Lalithaa Jewel",
+    "date": "2026-12-23",
+    "entry_price": "290",
+    "screens": [
+      "Jim Slater Zulu"
+    ],
+    "tags": [],
+    "score": 0.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:08"
+  },
+  {
+    "name": "SRM Contractors",
+    "date": "2026-12-23",
+    "entry_price": "393",
+    "screens": [
+      "Jim Slater Zulu"
+    ],
+    "tags": [
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 1.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:08"
+  },
+  {
+    "name": "Gillette India",
+    "date": "2026-12-23",
+    "entry_price": "7368",
+    "screens": [
+      "Driehaus Momentum",
+      "Altman Z Score",
+      "Swing Pick"
+    ],
+    "tags": [
+      "\ud83d\udcc8 Swing",
+      "\ud83d\udd25 Multi-Screen",
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 4.0,
+    "priority": "Medium",
+    "logged_at": "2026-12-23 10:44:09"
+  },
+  {
+    "name": "BSE",
+    "date": "2026-12-23",
+    "entry_price": "4312",
+    "screens": [
+      "Driehaus Momentum"
+    ],
+    "tags": [
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 1.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:09"
+  },
+  {
+    "name": "Ingersoll-Rand",
+    "date": "2026-12-23",
+    "entry_price": "4113",
+    "screens": [
+      "Driehaus Momentum"
+    ],
+    "tags": [],
+    "score": 0.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:10"
+  },
+  {
+    "name": "Nidhi Granites",
+    "date": "2026-12-23",
+    "entry_price": "279",
+    "screens": [
+      "Driehaus Momentum"
+    ],
+    "tags": [],
+    "score": 0.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:10"
+  },
+  {
+    "name": "HDFC AMC",
+    "date": "2026-12-23",
+    "entry_price": "2648",
+    "screens": [
+      "Driehaus Momentum",
+      "High FII + Promoter"
+    ],
+    "tags": [
+      "\ud83c\udfdb High FII + Promoter"
+    ],
+    "score": 2.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:11"
+  },
+  {
+    "name": "D.P. Abhushan",
+    "date": "2026-12-23",
+    "entry_price": "1968",
+    "screens": [
+      "Driehaus Momentum"
+    ],
+    "tags": [
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 1.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:11"
+  },
+  {
+    "name": "Cospower Engine.",
+    "date": "2026-12-23",
+    "entry_price": "3600",
+    "screens": [
+      "Driehaus Momentum"
+    ],
+    "tags": [],
+    "score": 0.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:11"
+  },
+  {
+    "name": "Valiant Commun.",
+    "date": "2026-12-23",
+    "entry_price": "1568",
+    "screens": [
+      "Driehaus Momentum"
+    ],
+    "tags": [
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 1.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:12"
+  },
+  {
+    "name": "Purple Wave Info",
+    "date": "2026-12-23",
+    "entry_price": "745",
+    "screens": [
+      "Driehaus Momentum"
+    ],
+    "tags": [],
+    "score": 0.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:12"
+  },
+  {
+    "name": "Bharat Electron",
+    "date": "2026-12-23",
+    "entry_price": "423",
+    "screens": [
+      "Driehaus Momentum",
+      "Swing Pick",
+      "High FII + Promoter"
+    ],
+    "tags": [
+      "\ud83d\udcc8 Swing",
+      "\ud83c\udfdb High FII + Promoter",
+      "\ud83d\udd25 Multi-Screen",
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 5.5,
+    "priority": "Medium",
+    "logged_at": "2026-12-23 10:44:13"
+  },
+  {
+    "name": "Force Motors",
+    "date": "2026-12-23",
+    "entry_price": "26700",
+    "screens": [
+      "Driehaus Momentum",
+      "High FII + Promoter"
+    ],
+    "tags": [
+      "\ud83c\udfdb High FII + Promoter",
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 3.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:13"
+  },
+  {
+    "name": "Sharda Motor",
+    "date": "2026-12-23",
+    "entry_price": "1141",
+    "screens": [
+      "Driehaus Momentum",
+      "Swing Pick"
+    ],
+    "tags": [
+      "\ud83d\udcc8 Swing",
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 2.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:14"
+  },
+  {
+    "name": "eClerx Services",
+    "date": "2026-12-23",
+    "entry_price": "1670",
+    "screens": [
+      "Driehaus Momentum",
+      "Crash Recovery"
+    ],
+    "tags": [
+      "\ud83d\ude80 Recovery"
+    ],
+    "score": 1.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:14"
+  },
+  {
+    "name": "Bansal Roofing",
+    "date": "2026-12-23",
+    "entry_price": "193",
+    "screens": [
+      "Driehaus Momentum"
+    ],
+    "tags": [
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 1.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:15"
+  },
+  {
+    "name": "Persistent Systems",
+    "date": "2026-12-23",
+    "entry_price": "6235",
+    "screens": [
+      "Driehaus Momentum"
+    ],
+    "tags": [
+      "\u26a0\ufe0f News-"
+    ],
+    "score": 0.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:15"
+  },
+  {
+    "name": "Goel Construct.",
+    "date": "2026-12-23",
+    "entry_price": "671",
+    "screens": [
+      "Driehaus Momentum"
+    ],
+    "tags": [
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 1.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:15"
+  },
+  {
+    "name": "Macfos",
+    "date": "2026-12-23",
+    "entry_price": "1186",
+    "screens": [
+      "Driehaus Momentum"
+    ],
+    "tags": [
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 1.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:16"
+  },
+  {
+    "name": "SRM Energy Ltd",
+    "date": "2026-12-23",
+    "entry_price": "24.30",
+    "screens": [
+      "Altman Z Score"
+    ],
+    "tags": [],
+    "score": 0.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:16"
+  },
+  {
+    "name": "Eureka Industrie",
+    "date": "2026-12-23",
+    "entry_price": "10.45",
+    "screens": [
+      "Altman Z Score"
+    ],
+    "tags": [],
+    "score": 0.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:17"
+  },
+  {
+    "name": "Magnus Steel",
+    "date": "2026-12-23",
+    "entry_price": "17.08",
+    "screens": [
+      "Altman Z Score"
+    ],
+    "tags": [
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 1.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:17"
+  },
+  {
+    "name": "Rap Corp",
+    "date": "2026-12-23",
+    "entry_price": "33.00",
+    "screens": [
+      "Altman Z Score"
+    ],
+    "tags": [],
+    "score": 0.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:17"
+  },
+  {
+    "name": "Ksolves India",
+    "date": "2026-12-23",
+    "entry_price": "196",
+    "screens": [
+      "Altman Z Score"
+    ],
+    "tags": [],
+    "score": 0.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:18"
+  },
+  {
+    "name": "Tips Music",
+    "date": "2026-12-23",
+    "entry_price": "774",
+    "screens": [
+      "Altman Z Score",
+      "High FII + Promoter"
+    ],
+    "tags": [
+      "\ud83c\udfdb High FII + Promoter",
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 3.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:18"
+  },
+  {
+    "name": "Tikona Communication",
+    "date": "2026-12-23",
+    "entry_price": "52.50",
+    "screens": [
+      "Altman Z Score"
+    ],
+    "tags": [
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 1.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:18"
+  },
+  {
+    "name": "ICICI AMC",
+    "date": "2026-12-23",
+    "entry_price": "2949",
+    "screens": [
+      "Altman Z Score"
+    ],
+    "tags": [],
+    "score": 0.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:19"
+  },
+  {
+    "name": "Simca Advertis.",
+    "date": "2026-12-23",
+    "entry_price": "490",
+    "screens": [
+      "Altman Z Score"
+    ],
+    "tags": [],
+    "score": 0.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:19"
+  },
+  {
+    "name": "Colgate-Palmoliv",
+    "date": "2026-12-23",
+    "entry_price": "1617",
+    "screens": [
+      "Altman Z Score"
+    ],
+    "tags": [
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 1.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:20"
+  },
+  {
+    "name": "Infrax Renewable",
+    "date": "2026-12-23",
+    "entry_price": "158",
+    "screens": [
+      "Altman Z Score"
+    ],
+    "tags": [],
+    "score": 0.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:20"
+  },
+  {
+    "name": "MPF Systems",
+    "date": "2026-12-23",
+    "entry_price": "36.27",
+    "screens": [
+      "Altman Z Score"
+    ],
+    "tags": [
+      "\u26a0\ufe0f News-"
+    ],
+    "score": 0.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:21"
+  },
+  {
+    "name": "Kartik Invest.",
+    "date": "2026-12-23",
+    "entry_price": "7530",
+    "screens": [
+      "Altman Z Score"
+    ],
+    "tags": [
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 1.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:21"
+  },
+  {
+    "name": "Omega Ag Seeds",
+    "date": "2026-12-23",
+    "entry_price": "9.50",
+    "screens": [
+      "Altman Z Score"
+    ],
+    "tags": [
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 1.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:21"
+  },
+  {
+    "name": "Sanofi Consumer",
+    "date": "2026-12-23",
+    "entry_price": "3621",
+    "screens": [
+      "Altman Z Score"
+    ],
+    "tags": [
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 1.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:22"
+  },
+  {
+    "name": "Vans Electroengineerings",
+    "date": "2026-12-23",
+    "entry_price": "590",
+    "screens": [
+      "Altman Z Score"
+    ],
+    "tags": [],
+    "score": 0.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:22"
+  },
+  {
+    "name": "Nestle India",
+    "date": "2026-12-23",
+    "entry_price": "1293",
+    "screens": [
+      "Altman Z Score"
+    ],
+    "tags": [],
+    "score": 0.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:23"
+  },
+  {
+    "name": "P & G Health Ltd",
+    "date": "2026-12-23",
+    "entry_price": "5751",
+    "screens": [
+      "Altman Z Score",
+      "High FII + Promoter"
+    ],
+    "tags": [
+      "\ud83c\udfdb High FII + Promoter"
+    ],
+    "score": 2.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:23"
+  },
+  {
+    "name": "Central Mine Pla",
+    "date": "2026-12-23",
+    "entry_price": "214",
+    "screens": [
+      "Crash Recovery"
+    ],
+    "tags": [
+      "\ud83d\ude80 Recovery",
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 2.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:24"
+  },
+  {
+    "name": "Sacheerome",
+    "date": "2026-12-23",
+    "entry_price": "449",
+    "screens": [
+      "Crash Recovery"
+    ],
+    "tags": [
+      "\ud83d\ude80 Recovery",
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 2.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:24"
+  },
+  {
+    "name": "Sika Interplant",
+    "date": "2026-12-23",
+    "entry_price": "887",
+    "screens": [
+      "Crash Recovery"
+    ],
+    "tags": [
+      "\ud83d\ude80 Recovery",
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 2.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:24"
+  },
+  {
+    "name": "Apar Inds.",
+    "date": "2026-12-23",
+    "entry_price": "15200",
+    "screens": [
+      "Crash Recovery"
+    ],
+    "tags": [
+      "\ud83d\ude80 Recovery",
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 2.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:25"
+  },
+  {
+    "name": "L. T. Elevator",
+    "date": "2026-12-23",
+    "entry_price": "304",
+    "screens": [
+      "Crash Recovery"
+    ],
+    "tags": [
+      "\ud83d\ude80 Recovery",
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 2.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:25"
+  },
+  {
+    "name": "Sky Gold & Diam.",
+    "date": "2026-12-23",
+    "entry_price": "904",
+    "screens": [
+      "Crash Recovery",
+      "Swing Pick"
+    ],
+    "tags": [
+      "\ud83d\ude80 Recovery",
+      "\ud83d\udcc8 Swing",
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 4.0,
+    "priority": "Medium",
+    "logged_at": "2026-12-23 10:44:25"
+  },
+  {
+    "name": "Dhabriya Poly.",
+    "date": "2026-12-23",
+    "entry_price": "510",
+    "screens": [
+      "Crash Recovery"
+    ],
+    "tags": [
+      "\ud83d\ude80 Recovery"
+    ],
+    "score": 1.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:26"
+  },
+  {
+    "name": "Expleo Solutions",
+    "date": "2026-12-23",
+    "entry_price": "769",
+    "screens": [
+      "Crash Recovery"
+    ],
+    "tags": [
+      "\ud83d\ude80 Recovery",
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 2.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:26"
+  },
+  {
+    "name": "Karamtara Engg.",
+    "date": "2026-12-23",
+    "entry_price": "361",
+    "screens": [
+      "Crash Recovery"
+    ],
+    "tags": [
+      "\ud83d\ude80 Recovery"
+    ],
+    "score": 1.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:27"
+  },
+  {
+    "name": "IIRM Holdings",
+    "date": "2026-12-23",
+    "entry_price": "110",
+    "screens": [
+      "Crash Recovery"
+    ],
+    "tags": [
+      "\ud83d\ude80 Recovery",
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 2.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:27"
+  },
+  {
+    "name": "Godrej Agrovet",
+    "date": "2026-12-23",
+    "entry_price": "585",
+    "screens": [
+      "Crash Recovery"
+    ],
+    "tags": [
+      "\ud83d\ude80 Recovery",
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 2.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:27"
+  },
+  {
+    "name": "Empire Inds.",
+    "date": "2026-12-23",
+    "entry_price": "956",
+    "screens": [
+      "Crash Recovery"
+    ],
+    "tags": [
+      "\ud83d\ude80 Recovery"
+    ],
+    "score": 1.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:28"
+  },
+  {
+    "name": "Lumax Industries",
+    "date": "2026-12-23",
+    "entry_price": "5614",
+    "screens": [
+      "Crash Recovery"
+    ],
+    "tags": [
+      "\ud83d\ude80 Recovery"
+    ],
+    "score": 1.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:28"
+  },
+  {
+    "name": "Firstsour.Solu.",
+    "date": "2026-12-23",
+    "entry_price": "301",
+    "screens": [
+      "Crash Recovery"
+    ],
+    "tags": [
+      "\ud83d\ude80 Recovery",
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 2.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:29"
+  },
+  {
+    "name": "Vishnu Chemicals",
+    "date": "2026-12-23",
+    "entry_price": "535",
+    "screens": [
+      "Crash Recovery"
+    ],
+    "tags": [
+      "\ud83d\ude80 Recovery",
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 2.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:29"
+  },
+  {
+    "name": "Kaveri Seed Co.",
+    "date": "2026-12-23",
+    "entry_price": "754",
+    "screens": [
+      "Crash Recovery"
+    ],
+    "tags": [
+      "\ud83d\ude80 Recovery",
+      "\u26a0\ufe0f News-"
+    ],
+    "score": 1.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:29"
+  },
+  {
+    "name": "Gopal Snacks",
+    "date": "2026-12-23",
+    "entry_price": "280",
+    "screens": [
+      "Crash Recovery"
+    ],
+    "tags": [
+      "\ud83d\ude80 Recovery",
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 2.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:30"
+  },
+  {
+    "name": "SMR Jewels",
+    "date": "2026-12-23",
+    "entry_price": "75.00",
+    "screens": [
+      "Quality 40-80"
+    ],
+    "tags": [
+      "\ud83d\udc8e 40-80"
+    ],
+    "score": 0.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:30"
+  },
+  {
+    "name": "GenXAI Analytics",
+    "date": "2026-12-23",
+    "entry_price": "75.00",
+    "screens": [
+      "Quality 40-80"
+    ],
+    "tags": [
+      "\ud83d\udc8e 40-80",
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 1.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:30"
+  },
+  {
+    "name": "GK Energy",
+    "date": "2026-12-23",
+    "entry_price": "76.90",
+    "screens": [
+      "Quality 40-80"
+    ],
+    "tags": [
+      "\ud83d\udc8e 40-80",
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 1.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:31"
+  },
+  {
+    "name": "Axiom Gas Engi.",
+    "date": "2026-12-23",
+    "entry_price": "40.80",
+    "screens": [
+      "Quality 40-80"
+    ],
+    "tags": [
+      "\ud83d\udc8e 40-80"
+    ],
+    "score": 0.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:31"
+  },
+  {
+    "name": "Umiya Mobile",
+    "date": "2026-12-23",
+    "entry_price": "76.00",
+    "screens": [
+      "Quality 40-80"
+    ],
+    "tags": [
+      "\ud83d\udc8e 40-80"
+    ],
+    "score": 0.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:32"
+  },
+  {
+    "name": "NMDC",
+    "date": "2026-12-23",
+    "entry_price": "65.28",
+    "screens": [
+      "Quality 40-80"
+    ],
+    "tags": [
+      "\ud83d\udc8e 40-80",
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 1.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:32"
+  },
+  {
+    "name": "Bizotic Commer.",
+    "date": "2026-12-23",
+    "entry_price": "75.35",
+    "screens": [
+      "Quality 40-80"
+    ],
+    "tags": [
+      "\ud83d\udc8e 40-80",
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 1.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:32"
+  },
+  {
+    "name": "Star Imaging",
+    "date": "2026-12-23",
+    "entry_price": "59.10",
+    "screens": [
+      "Quality 40-80"
+    ],
+    "tags": [
+      "\ud83d\udc8e 40-80"
+    ],
+    "score": 0.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:33"
+  },
+  {
+    "name": "Radhika Jeweltec",
+    "date": "2026-12-23",
+    "entry_price": "55.52",
+    "screens": [
+      "Quality 40-80"
+    ],
+    "tags": [
+      "\ud83d\udc8e 40-80",
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 1.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:33"
+  },
+  {
+    "name": "Shri Techtex",
+    "date": "2026-12-23",
+    "entry_price": "60.40",
+    "screens": [
+      "Quality 40-80"
+    ],
+    "tags": [
+      "\ud83d\udc8e 40-80",
+      "\u26a0\ufe0f News-"
+    ],
+    "score": 0.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:33"
+  },
+  {
+    "name": "TPL Plastech",
+    "date": "2026-12-23",
+    "entry_price": "77.25",
+    "screens": [
+      "Quality 40-80"
+    ],
+    "tags": [
+      "\ud83d\udc8e 40-80"
+    ],
+    "score": 0.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:34"
+  },
+  {
+    "name": "Hexagon Nutri.",
+    "date": "2026-12-23",
+    "entry_price": "57.77",
+    "screens": [
+      "Quality 40-80"
+    ],
+    "tags": [
+      "\ud83d\udc8e 40-80",
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 1.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:34"
+  },
+  {
+    "name": "Mahendra Realtor",
+    "date": "2026-12-23",
+    "entry_price": "52.80",
+    "screens": [
+      "Quality 40-80"
+    ],
+    "tags": [
+      "\ud83d\udc8e 40-80"
+    ],
+    "score": 0.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:34"
+  },
+  {
+    "name": "Emerald Finance",
+    "date": "2026-12-23",
+    "entry_price": "48.89",
+    "screens": [
+      "Quality 40-80"
+    ],
+    "tags": [
+      "\ud83d\udc8e 40-80"
+    ],
+    "score": 0.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:35"
+  },
+  {
+    "name": "Sera Investments",
+    "date": "2026-12-23",
+    "entry_price": "72.00",
+    "screens": [
+      "Quality 40-80"
+    ],
+    "tags": [
+      "\ud83d\udc8e 40-80"
+    ],
+    "score": 0.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:35"
+  },
+  {
+    "name": "Retaggio Indust.",
+    "date": "2026-12-23",
+    "entry_price": "66.00",
+    "screens": [
+      "Quality 40-80"
+    ],
+    "tags": [
+      "\ud83d\udc8e 40-80",
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 1.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:36"
+  },
+  {
+    "name": "Clear Secured",
+    "date": "2026-12-23",
+    "entry_price": "58.00",
+    "screens": [
+      "Quality 40-80"
+    ],
+    "tags": [
+      "\ud83d\udc8e 40-80",
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 1.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:36"
+  },
+  {
+    "name": "Jay Bee Laminati",
+    "date": "2026-12-23",
+    "entry_price": "57.50",
+    "screens": [
+      "Quality 40-80"
+    ],
+    "tags": [
+      "\ud83d\udc8e 40-80"
+    ],
+    "score": 0.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:36"
+  },
+  {
+    "name": "Shalibhadra Fin.",
+    "date": "2026-12-23",
+    "entry_price": "78.60",
+    "screens": [
+      "Quality 40-80"
+    ],
+    "tags": [
+      "\ud83d\udc8e 40-80",
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 1.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:37"
+  },
+  {
+    "name": "Sonam",
+    "date": "2026-12-23",
+    "entry_price": "65.09",
+    "screens": [
+      "Quality 40-80"
+    ],
+    "tags": [
+      "\ud83d\udc8e 40-80"
+    ],
+    "score": 0.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:37"
+  },
+  {
+    "name": "Accord Transformer",
+    "date": "2026-12-23",
+    "entry_price": "76.95",
+    "screens": [
+      "Quality 40-80"
+    ],
+    "tags": [
+      "\ud83d\udc8e 40-80",
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 1.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:38"
+  },
+  {
+    "name": "Excelsoft Tech.",
+    "date": "2026-12-23",
+    "entry_price": "68.50",
+    "screens": [
+      "Quality 40-80"
+    ],
+    "tags": [
+      "\ud83d\udc8e 40-80"
+    ],
+    "score": 0.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:38"
+  },
+  {
+    "name": "Lords Mark Industries",
+    "date": "2026-12-23",
+    "entry_price": "52.70",
+    "screens": [
+      "Quality 40-80"
+    ],
+    "tags": [
+      "\ud83d\udc8e 40-80"
+    ],
+    "score": 0.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:38"
+  },
+  {
+    "name": "Brigade Hotel",
+    "date": "2026-12-23",
+    "entry_price": "51.50",
+    "screens": [
+      "Quality 40-80"
+    ],
+    "tags": [
+      "\ud83d\udc8e 40-80"
+    ],
+    "score": 0.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:39"
+  },
+  {
+    "name": "Marico",
+    "date": "2026-12-23",
+    "entry_price": "960",
+    "screens": [
+      "Swing Pick",
+      "High FII + Promoter"
+    ],
+    "tags": [
+      "\ud83d\udcc8 Swing",
+      "\ud83c\udfdb High FII + Promoter",
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 4.5,
+    "priority": "Medium",
+    "logged_at": "2026-12-23 10:44:39"
+  },
+  {
+    "name": "Cupid",
+    "date": "2026-12-23",
+    "entry_price": "408",
+    "screens": [
+      "Swing Pick"
+    ],
+    "tags": [
+      "\ud83d\udcc8 Swing",
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 2.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:40"
+  },
+  {
+    "name": "Corona Remedies",
+    "date": "2026-12-23",
+    "entry_price": "2597",
+    "screens": [
+      "Swing Pick"
+    ],
+    "tags": [
+      "\ud83d\udcc8 Swing"
+    ],
+    "score": 1.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:40"
+  },
+  {
+    "name": "Hind.Aeronautics",
+    "date": "2026-12-23",
+    "entry_price": "5725",
+    "screens": [
+      "Swing Pick",
+      "High FII + Promoter"
+    ],
+    "tags": [
+      "\ud83d\udcc8 Swing",
+      "\ud83c\udfdb High FII + Promoter"
+    ],
+    "score": 3.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:41"
+  },
+  {
+    "name": "Action Const.Eq.",
+    "date": "2026-12-23",
+    "entry_price": "1326",
+    "screens": [
+      "Swing Pick",
+      "High FII + Promoter"
+    ],
+    "tags": [
+      "\ud83d\udcc8 Swing",
+      "\ud83c\udfdb High FII + Promoter",
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 4.5,
+    "priority": "Medium",
+    "logged_at": "2026-12-23 10:44:41"
+  },
+  {
+    "name": "Engineers India",
+    "date": "2026-12-23",
+    "entry_price": "325",
+    "screens": [
+      "Swing Pick",
+      "High FII + Promoter"
+    ],
+    "tags": [
+      "\ud83d\udcc8 Swing",
+      "\ud83c\udfdb High FII + Promoter"
+    ],
+    "score": 3.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:42"
+  },
+  {
+    "name": "Anthem Bioscienc",
+    "date": "2026-12-23",
+    "entry_price": "1075",
+    "screens": [
+      "Swing Pick"
+    ],
+    "tags": [
+      "\ud83d\udcc8 Swing",
+      "\u26a0\ufe0f News-"
+    ],
+    "score": 1.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:42"
+  },
+  {
+    "name": "A B B",
+    "date": "2026-12-23",
+    "entry_price": "7560",
+    "screens": [
+      "Swing Pick",
+      "High FII + Promoter"
+    ],
+    "tags": [
+      "\ud83d\udcc8 Swing",
+      "\ud83c\udfdb High FII + Promoter"
+    ],
+    "score": 3.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:42"
+  },
+  {
+    "name": "Lupin",
+    "date": "2026-12-23",
+    "entry_price": "2158",
+    "screens": [
+      "Swing Pick",
+      "High FII + Promoter"
+    ],
+    "tags": [
+      "\ud83d\udcc8 Swing",
+      "\ud83c\udfdb High FII + Promoter",
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 4.5,
+    "priority": "Medium",
+    "logged_at": "2026-12-23 10:44:43"
+  },
+  {
+    "name": "Macpower CNC",
+    "date": "2026-12-23",
+    "entry_price": "2441",
+    "screens": [
+      "Swing Pick"
+    ],
+    "tags": [
+      "\ud83d\udcc8 Swing",
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 2.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:43"
+  },
+  {
+    "name": "Hind. Unilever",
+    "date": "2026-12-23",
+    "entry_price": "2180",
+    "screens": [
+      "Swing Pick",
+      "High FII + Promoter"
+    ],
+    "tags": [
+      "\ud83d\udcc8 Swing",
+      "\ud83c\udfdb High FII + Promoter",
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 4.5,
+    "priority": "Medium",
+    "logged_at": "2026-12-23 10:44:44"
+  },
+  {
+    "name": "Aimtron",
+    "date": "2026-12-23",
+    "entry_price": "1972",
+    "screens": [
+      "Swing Pick"
+    ],
+    "tags": [
+      "\ud83d\udcc8 Swing"
+    ],
+    "score": 1.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:44"
+  },
+  {
+    "name": "ASM Technologies",
+    "date": "2026-12-23",
+    "entry_price": "6889",
+    "screens": [
+      "Swing Pick"
+    ],
+    "tags": [
+      "\ud83d\udcc8 Swing"
+    ],
+    "score": 1.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:45"
+  },
+  {
+    "name": "L&T Technology",
+    "date": "2026-12-23",
+    "entry_price": "4696",
+    "screens": [
+      "Swing Pick"
+    ],
+    "tags": [
+      "\ud83d\udcc8 Swing"
+    ],
+    "score": 1.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:46"
+  },
+  {
+    "name": "Privi Speci.",
+    "date": "2026-12-23",
+    "entry_price": "4153",
+    "screens": [
+      "Swing Pick"
+    ],
+    "tags": [
+      "\ud83d\udcc8 Swing",
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 2.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:46"
+  },
+  {
+    "name": "Dhoot Transmission",
+    "date": "2026-12-23",
+    "entry_price": "1861",
+    "screens": [
+      "Swing Pick"
+    ],
+    "tags": [
+      "\ud83d\udcc8 Swing"
+    ],
+    "score": 1.5,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:47"
+  },
+  {
+    "name": "Motherson Wiring",
+    "date": "2026-12-23",
+    "entry_price": "41.74",
+    "screens": [
+      "High FII + Promoter"
+    ],
+    "tags": [
+      "\ud83c\udfdb High FII + Promoter"
+    ],
+    "score": 2.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:47"
+  },
+  {
+    "name": "Cemindia Project",
+    "date": "2026-12-23",
+    "entry_price": "1379",
+    "screens": [
+      "High FII + Promoter"
+    ],
+    "tags": [
+      "\ud83c\udfdb High FII + Promoter"
+    ],
+    "score": 2.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:47"
+  },
+  {
+    "name": "Pidilite Inds.",
+    "date": "2026-12-23",
+    "entry_price": "1592",
+    "screens": [
+      "High FII + Promoter"
+    ],
+    "tags": [
+      "\ud83c\udfdb High FII + Promoter"
+    ],
+    "score": 2.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:48"
+  },
+  {
+    "name": "Eicher Motors",
+    "date": "2026-12-23",
+    "entry_price": "8399",
+    "screens": [
+      "High FII + Promoter"
+    ],
+    "tags": [
+      "\ud83c\udfdb High FII + Promoter",
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 3.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:48"
+  },
+  {
+    "name": "HCL Technologies",
+    "date": "2026-12-23",
+    "entry_price": "1424",
+    "screens": [
+      "High FII + Promoter"
+    ],
+    "tags": [
+      "\ud83c\udfdb High FII + Promoter",
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 3.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:49"
+  },
+  {
+    "name": "Fiem Industries",
+    "date": "2026-12-23",
+    "entry_price": "2064",
+    "screens": [
+      "High FII + Promoter"
+    ],
+    "tags": [
+      "\ud83c\udfdb High FII + Promoter",
+      "\ud83d\udcf0 News+"
+    ],
+    "score": 3.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:49"
+  },
+  {
+    "name": "Jyothy Labs",
+    "date": "2026-12-23",
+    "entry_price": "209",
+    "screens": [
+      "High FII + Promoter"
+    ],
+    "tags": [
+      "\ud83c\udfdb High FII + Promoter",
+      "\u26a0\ufe0f News-"
+    ],
+    "score": 2.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:50"
+  },
+  {
+    "name": "Emami",
+    "date": "2026-12-23",
+    "entry_price": "407",
+    "screens": [
+      "High FII + Promoter"
+    ],
+    "tags": [
+      "\ud83c\udfdb High FII + Promoter"
+    ],
+    "score": 2.0,
+    "priority": "Low",
+    "logged_at": "2026-12-23 10:44:50"
   }
 ]
