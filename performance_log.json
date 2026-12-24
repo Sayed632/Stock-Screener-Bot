@@ -113348,5 +113348,13 @@
     "score": 2.0,
     "priority": "Low",
     "logged_at": "2026-12-24 10:51:55"
+  },
+  {
+    "date": "2026-12-24",
+    "name": "GRASIM",
+    "entry_price": 3123.4,
+    "screens": [
+      "Swing"
+    ]
   }
 ]
