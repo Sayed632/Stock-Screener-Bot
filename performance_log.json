@@ -123758,5 +123758,37 @@
     "score": 2.0,
     "priority": "Low",
     "logged_at": "2026-12-30 11:10:40"
+  },
+  {
+    "date": "2026-12-30",
+    "name": "GRASIM",
+    "entry_price": 3176.0,
+    "screens": [
+      "Swing"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "name": "DMART",
+    "entry_price": 3520.0,
+    "screens": [
+      "Swing"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "name": "TVSMOTOR",
+    "entry_price": 4349.0,
+    "screens": [
+      "Swing"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "name": "NHPC",
+    "entry_price": 78.53,
+    "screens": [
+      "Swing"
+    ]
   }
 ]
