@@ -126284,5 +126284,21 @@
     "score": 3.0,
     "priority": "Low",
     "logged_at": "2026-12-31 11:29:42"
+  },
+  {
+    "date": "2026-12-31",
+    "name": "KOTAKBANK",
+    "entry_price": 521.7,
+    "screens": [
+      "Swing"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "name": "BHEL",
+    "entry_price": 443.25,
+    "screens": [
+      "Swing"
+    ]
   }
 ]
