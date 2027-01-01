@@ -128785,5 +128785,13 @@
     "score": 2.0,
     "priority": "Low",
     "logged_at": "2027-01-01 11:44:17"
+  },
+  {
+    "date": "2027-01-01",
+    "name": "APOLLOTYRE",
+    "entry_price": 433.2,
+    "screens": [
+      "Swing"
+    ]
   }
 ]
